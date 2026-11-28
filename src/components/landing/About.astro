@@ -4,11 +4,11 @@ import aboutImage from "@/assets/images/about.webp";
 import ArrowLink from "@/components/landing/ArrowLink.astro";
 ---
 
-<section id="about" class="grid grid-cols-1 items-center gap-4 md:grid-cols-2">
+<section id="about" class="grid grid-cols-1 items-center md:grid-cols-2">
   <Image
     src={aboutImage}
     alt="workspace about"
-    class="aspect-4/3 object-cover rounded-lg"
+    class="aspect-16/10 object-cover md:rounded-tl-lg md:rounded-bl-lg  rounded-lg md:rounded-none"
     loading="lazy"
     decoding="async"
   />

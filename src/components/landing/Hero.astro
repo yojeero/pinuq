@@ -14,10 +14,10 @@ const navItems = [
 ];
 ---
 
-<section class="relative overflow-hidden grid md:grid-cols-[60%_40%]">
-  <header class="flex w-full flex-col min-h-[700px]">
-    <div class="flex items-center py-12 justify-between">
-      <nav aria-label="Navigation" class="flex items-center gap-6">
+<section class="grid grid-col-1 md:grid-cols-2">
+  <header class="flex w-full flex-col">
+    <div class="flex items-center py-12 justify-between md:pl-4">
+      <nav aria-label="Navigation" class="flex items-center gap-8 ">
         {navItems.map((item) => (
   <a
     href={item.href}
@@ -37,7 +37,7 @@ const navItems = [
     </div>
 
     <div
-      class="flex-1 justify-evenly flex flex-col md:border-r-80 md:border-zinc-100 dark:md:border-taupe-700"
+      class="flex-1 justify-evenly flex flex-col"
     >
       <h1
         class="font-display text-[clamp(40px,6vw,72px)] leading-auto tracking-wide"
@@ -46,15 +46,15 @@ const navItems = [
         <span class="block text-foreground/50">&amp; Linux</span>
       </h1>
 
-      <p class="max-w-lg font-display text-2xl leading-snug">
+      <h2 class="max-w-lg font-display text-2xl leading-snug">
         Software, mobile apps and tech.
-      </p>
+      </h2>
 
-      <p class="tracking-wider">Engineering. Reviews. Tutorials.</p>
+      <h4 class="tracking-wider">Engineering. Reviews. Tutorials.</h4>
     </div>
 
     <div
-      class="grid grid-cols-1 md:grid-cols-2 items-center md:border-r-80 md:border-amber-500"
+      class="grid grid-cols-1 md:grid-cols-2 items-center"
     >
       <Image
         src={headImage}
@@ -73,7 +73,7 @@ const navItems = [
   <Image
     src={topImage}
     alt="workspace"
-    class="hidden md:block absolute object-cover right-0 top-0 mt-0 h-full w-[40%] rounded-br-lg"
+    class="hidden md:flex object-cover h-full border-l-60 border-gray-50 dark:border-taupe-950"
     loading="eager"
     decoding="async"
     fetchpriority="high"
