@@ -10,7 +10,7 @@ interface Props {
 const { posts } = Astro.props;
 ---
 
-<div id="journal" class="flex-1 justify-evenly p-4">
+<div id="journal" class="flex-1 justify-evenly md:p-4 pt-10">
 
   <div>
     <p class="text-xs uppercase">from the blog</p>
@@ -31,5 +31,5 @@ const { posts } = Astro.props;
 ))}
   </div>
 
-  <ArrowLink href="/blog/all" label="see all" />
+  <ArrowLink href="/blog/all" label="see all" class="py-4" />
 </div>
