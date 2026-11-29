@@ -12,34 +12,39 @@ const { posts } = Astro.props;
 ---
 
 <section id="blog">
+
   <div>
     <p class="text-xs uppercase">blog</p>
-
     <h2 class="font-display text-5xl leading-tight pb-8">Blog</h2>
   </div>
 
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-6">
+  <div class="grid grid-cols-1 md:grid-cols-2 md:gap-16">
     {posts.map(({ post, image }) => (
   <article class="group">
     <a href={`/blog/${post.id}/`} class="block overflow-hidden">
       <Image
         src={image}
         alt={post.data.title}
-        class="aspect-4/3 w-full object-cover rounded-lg"
+        class="aspect-16/10 w-full object-cover rounded-lg "
         loading="lazy"
         decoding="async"
       />
     </a>
 
-    <p class="text-xs pt-2">
+    <p class="text-xs p-3">
       <FormattedDate date={post.data.publishDate} format="short" />
     </p>
 
-    <h3 class="font-display text-3xl leading-12 pt-4">{post.data.title}</h3>
+    <div class="p-3 mb-3 justify-evenly flex flex-col">
 
-    <p class="line-clamp-2 mb-4">{post.data.excerpt}</p>
+    <h3 class="font-display text-3xl leading-12">{post.data.title}</h3>
+
+    <p class="line-clamp-3 py-4">{post.data.excerpt}</p>
 
     <ArrowLink href={`/blog/${post.id}/`} label="read more" />
+    
+    </div>
+
   </article>
 ))}
   </div>
