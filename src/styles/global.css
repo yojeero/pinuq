@@ -10,7 +10,7 @@
 @custom-variant dark (&:where(.dark *));
 
 :root {
-  --background: #ffffff;
+  --background: #f4f4f5;
   --foreground: #272727;
 }
 

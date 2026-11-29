@@ -3,15 +3,15 @@ const currentYear = new Date().getFullYear();
 ---
 
 <footer
-  class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between p-8 md:p-24 border-t"
+  class="flex flex-col min-h-64 justify-center gap-4 md:flex-row md:items-center md:justify-between md:p-24 bg-background"
 >
   <div
-    class="flex gap-2 capitalize text-teal-600 tracking-wider font-display text-2xl"
+    class="flex gap-2 capitalize text-mist-600 tracking-wider font-display text-2xl"
   >
     <a
       href="https://github.com/yojeero"
       aria-label="Github"
-      class="hover:text-mauve-700"
+      class="hover:text-green-600"
     >
       <span>github</span>
     </a>
@@ -20,7 +20,7 @@ const currentYear = new Date().getFullYear();
     <a
       href="https://yojee.vercel.app"
       aria-label="Web"
-      class="hover:text-blue-500"
+      class="hover:text-amber-600"
     >
       <span>Yojee</span>
     </a>
@@ -33,7 +33,7 @@ const currentYear = new Date().getFullYear();
 
   <div>
     <p class="py-4 text-xs capitalize">
-      Astro | Bun | Vite | Biome | Tailwind CSS | TypeScript | <span class="text-teal-600">Pinuq {currentYear}</span>
+      Astro | Bun | Vite | Biome | Tailwind CSS | TypeScript | <span class="text-mist-600">Pinuq {currentYear}</span>
     </p>
   </div>
 </footer>

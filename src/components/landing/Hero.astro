@@ -7,9 +7,10 @@ import ArrowLink from "@/components/landing/ArrowLink.astro";
 import ThemeToggle from "@/components/ThemeToggle.astro";
 
 const navItems = [
-  { text: "", href: "/", icon: "home" },
-  { text: "Blog", href: "/blog/all" },
+  // { text: "", href: "/", icon: "home" },
+  { text: "Home", href: "/" },  
   { text: "About", href: "#about" },
+  { text: "Blog", href: "/blog/all" },
   { text: "Team", href: "#team" },
 ];
 ---
@@ -21,11 +22,11 @@ const navItems = [
         {navItems.map((item) => (
   <a
     href={item.href}
-    class="inline-flex items-center gap-2 tracking-wider text-foreground hover:text-teal-600 transition-colors duration-300"
+    class="inline-flex items-center gap-2 tracking-wider text-mist-600 hover:text-rose-500 transition-colors duration-300"
   >
-    {item.icon && (
-      <Icon name={item.icon} class="h-6 w-6 text-teal-600 shrink-0" />
-    )}
+    {/* {item.icon && (
+      <Icon name={item.icon} class="h-6 w-6 text-mist-600 shrink-0" />
+    )} */}
     {item.text && (
       <span class="capitalize leading-none">{item.text}</span>
     )}
