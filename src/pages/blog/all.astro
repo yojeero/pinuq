@@ -1,5 +1,7 @@
 ---
 import { getCollection } from "astro:content";
+import Footer from "@/components/landing/Footer.astro";
+import Navigation from "@/components/Navigation.astro";
 import PostListItem from "@/components/PostListItem.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { sortItemsByDateDesc } from "@/utils/data-utils";
@@ -8,7 +10,10 @@ const allPosts = (await getCollection("blog")).sort(sortItemsByDateDesc);
 ---
 
 <BaseLayout title="All posts" description="All posts.">
-  <section class="w-full mx-auto max-w-4xl p-4 lg:py-32">
+
+  <Navigation />
+
+  <section class="w-full mx-auto max-w-4xl p-4 lg:py-32 bg-background">
     <h2
       class="text-4xl md:text-5xl lg:text-6xl font-display dark:text-mist tracking-wide mb-8"
     >
@@ -18,4 +23,7 @@ const allPosts = (await getCollection("blog")).sort(sortItemsByDateDesc);
       {allPosts.map((post) => <PostListItem post={post} hideTags={false} />)}
     </ul>
   </section>
+
+  <Footer />
+
 </BaseLayout>

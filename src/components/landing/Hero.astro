@@ -7,14 +7,16 @@ import ThemeToggle from "@/components/ThemeToggle.astro";
 
 const navItems = [
   // { text: "", href: "/", icon: "home" },
-  { text: "Home", href: "/" },  
+  { text: "Home", href: "/" },
   { text: "About", href: "#about" },
   { text: "Blog", href: "/blog/all" },
   { text: "Team", href: "#team" },
 ];
 ---
 
-<section class="grid grid-col-1 md:grid-cols-[auto_1fr] min-h-[700px] bg-background">
+<section
+  class="grid grid-col-1 md:grid-cols-[auto_1fr] min-h-[700px] bg-background"
+>
   <header class="flex w-full flex-col">
     <div class="flex items-center py-12 justify-between">
       <nav aria-label="Navigation" class="flex items-center gap-8">
@@ -26,9 +28,7 @@ const navItems = [
     {/* {item.icon && (
       <Icon name={item.icon} class="h-6 w-6 text-mist-600 shrink-0" />
     )} */}
-    {item.text && (
-      <span class="capitalize leading-none">{item.text}</span>
-    )}
+    {item.text && <span class="capitalize leading-none">{item.text}</span>}
   </a>
 ))}
       </nav>
@@ -36,26 +36,21 @@ const navItems = [
       <ThemeToggle />
     </div>
 
-    <div
-      class="flex-1 justify-center flex flex-col mx-auto text-center"
-    >
+    <div class="flex-1 justify-center flex flex-col mx-auto text-center">
       <h1
         class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide"
-      > 
+      >
         <span class="block">Digital, Apps</span>
         <span class="block text-foreground/50">&amp; Linux</span>
       </h1>
 
       <h2 class="font-display text-2xl tracking-wider py-8">
         Software, mobile apps and tech.
-      <p class="text-lg">Engineering. Reviews. Tutorials.</p>
-   </h2>
-
+        <p class="text-lg">Engineering. Reviews. Tutorials.</p>
+      </h2>
     </div>
 
-    <div
-      class="grid grid-cols-1 md:grid-cols-2 items-center"
-    >
+    <div class="grid grid-cols-1 md:grid-cols-2 items-center">
       <Image
         src={headImage}
         alt="head image presentation"
@@ -64,7 +59,9 @@ const navItems = [
         decoding="async"
       />
 
-      <div class="w-fit flex py-2 pl-4 border-l-3 border-amber-500 mt-6 md:mt-0">
+      <div
+        class="w-fit flex py-2 pl-4 border-l-3 border-amber-500 mt-6 md:mt-0"
+      >
         <ArrowLink href="#about" label="start reading" />
       </div>
     </div>

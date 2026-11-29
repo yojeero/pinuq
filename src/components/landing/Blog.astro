@@ -12,7 +12,6 @@ const { posts } = Astro.props;
 ---
 
 <section id="blog">
-
   <div>
     <p class="text-xs uppercase">blog</p>
     <h2 class="font-display text-5xl leading-tight pb-8">Blog</h2>
@@ -36,15 +35,12 @@ const { posts } = Astro.props;
     </p>
 
     <div class="p-3 mb-3 justify-evenly flex flex-col">
+      <h3 class="font-display text-3xl leading-12">{post.data.title}</h3>
 
-    <h3 class="font-display text-3xl leading-12">{post.data.title}</h3>
+      <p class="line-clamp-3 py-4">{post.data.excerpt}</p>
 
-    <p class="line-clamp-3 py-4">{post.data.excerpt}</p>
-
-    <ArrowLink href={`/blog/${post.id}/`} label="read more" />
-    
+      <ArrowLink href={`/blog/${post.id}/`} label="read more" />
     </div>
-
   </article>
 ))}
   </div>

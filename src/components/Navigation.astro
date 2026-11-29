@@ -1,0 +1,61 @@
+---
+import { Image } from "astro:assets";
+import officeImage from "@/assets/images/office.webp";
+import ThemeToggle from "@/components/ThemeToggle.astro";
+
+const navItems = [
+  // { text: "", href: "/", icon: "home" },
+  { text: "Home", href: "/" },
+  { text: "About", href: "/#about" },
+  { text: "Blog", href: "/blog/all" },
+  { text: "Team", href: "/#team" },
+];
+---
+
+  <header class="grid w-full max-w-7xl mx-auto ">
+
+    <section class="flex w-full items-center py-12 justify-between">
+
+      <nav aria-label="Navigation" class="flex items-center gap-8">
+
+        {navItems.map((item) => (
+  <a
+    href={item.href}
+    class="inline-flex items-center gap-2 tracking-wider text-mist-600 hover:text-rose-500 transition-colors duration-300"
+  >
+
+    {item.text && <span class="capitalize leading-none">{item.text}</span>}
+  </a>
+))}     
+
+      </nav>
+
+       <ThemeToggle />
+    
+    </section>
+
+      <section class="flex w-full flex-col text-center">
+
+      <h1
+        class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide"
+      >
+        <span class="block">Digital, Apps</span>
+        <span class="block text-foreground/50">&amp; Linux</span>
+      </h1>
+
+      <h2 class="font-display text-2xl tracking-wider py-8">
+        Software, mobile apps and tech.
+        <p class="text-lg">Engineering. Reviews. Tutorials.</p>
+      </h2>
+
+      <Image
+        src={officeImage}
+        alt="head image presentation"
+        class="w-full md:w-full aspect-16/10 object-cover rounded-lg mx-auto"
+        loading="lazy"
+        decoding="async"
+      />
+
+    </section>
+
+  </header>
