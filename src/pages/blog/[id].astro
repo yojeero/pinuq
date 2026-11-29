@@ -125,15 +125,15 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
   {(olderPost || newerPost) && (
   <nav
     aria-label="Post navigation"
-    class="w-full max-w-2xl mx-auto py-8 gap-2 flex justify-center"
+    class="w-full max-w-5xl mx-auto mt-24 gap-6 flex justify-center border-y text-lg capitalize tracking-wide py-3 text-indigo-400/60"
   >
     {olderPost ? (
       <a
         href={`/blog/${olderPost.id}/`}
-        class="flex flex-col w-fit inline-flex border border-teal-600 px-4 py-3 hover:text-rose-600 tracking-wide rounded-md text-right "
+        class="flex flex-col w-fit inline-flex hover:text-rose-600 text-right"
       >
-        <span class="block text-xs mb-2">&larr; Prev</span>
-        <span class="block text-sm capitalize">{olderPost.data.title}</span>
+        <span>&larr; Prev</span>
+        <span>{olderPost.data.title}</span>
       </a>
     ) : (
       <span class="hidden sm:block" aria-hidden="true" />
@@ -141,10 +141,10 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
     {newerPost && (
       <a
         href={`/blog/${newerPost.id}/`}
-        class="flex flex-col w-fit inline-flex border border-teal-600 px-4 py-3 hover:text-rose-600 tracking-wide rounded-md text-left"
+        class="flex flex-col w-fit inline-flex hover:text-rose-600 text-left"
       >
-        <span class="block text-xs mb-2">Next &rarr;</span>
-        <span class="block text-sm capitalize">{newerPost.data.title}</span>
+        <span>Next &rarr;</span>
+        <span>{newerPost.data.title}</span>
       </a>
     )}
   </nav>
