@@ -5,9 +5,11 @@ import { resolveAvatar } from "@/utils/team-utils";
 ---
 
 <section id="team" class="pb-8 border-b md:border-0">
-  <p class="text-xs uppercase">our</p>
 
-  <h2 class="font-display text-5xl leading-tight pb-8">Team</h2>
+  <div>
+    <p class="text-xs uppercase">our</p>
+    <h2 class="font-display text-5xl leading-tight pb-8">Team</h2>
+  </div>
 
   <div class="grid grid-cols-3 gap-x-6 gap-y-10">
     {team.map((member) => {
@@ -24,9 +26,10 @@ import { resolveAvatar } from "@/utils/team-utils";
       />
 
       <p class="text-lg mt-3">{member.name}</p>
-      <p class="leading-4 py-1 text-taupe-600">{member.role}</p>
+      <p class="text-sm leading-4 py-1 text-foreground/90">{member.role}</p> 
     </div>
   );
 })}
   </div>
+
 </section>

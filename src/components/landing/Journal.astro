@@ -11,9 +11,11 @@ const { posts } = Astro.props;
 ---
 
 <div id="journal" class="flex-1 justify-evenly p-4">
-  <p class="text-xs uppercase">from the blog</p>
 
-  <h2 class="font-display text-5xl leading-tight pb-8">Journal</h2>
+  <div>
+    <p class="text-xs uppercase">from the blog</p>
+    <h2 class="font-display text-5xl leading-tight pb-8">Journal</h2>
+  </div>
 
   <div>
     {posts.map((post, i) => (
