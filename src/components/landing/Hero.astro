@@ -15,7 +15,7 @@ const navItems = [
 ];
 ---
 
-<section class="grid grid-col-1 md:grid-cols-[auto_1fr] min-h-[700px] bg-zinc-100 dark:bg-taupe-900">
+<section class="grid grid-col-1 md:grid-cols-[auto_1fr] min-h-[700px] bg-background">
   <header class="flex w-full flex-col">
     <div class="flex items-center py-12 justify-between md:pl-4">
       <nav aria-label="Navigation" class="flex items-center gap-8 ">
@@ -38,20 +38,20 @@ const navItems = [
     </div>
 
     <div
-      class="flex-1 justify-evenly flex flex-col"
+      class="flex-1 justify-center flex flex-col mx-auto text-center"
     >
       <h1
-        class="font-display text-[clamp(40px,6vw,72px)] leading-auto tracking-wide"
-      >
+        class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide"
+      > 
         <span class="block">Digital, Apps</span>
         <span class="block text-foreground/50">&amp; Linux</span>
       </h1>
 
-      <h2 class="max-w-lg font-display text-2xl leading-snug">
+      <h2 class="font-display text-2xl tracking-wider py-8">
         Software, mobile apps and tech.
-      </h2>
+      <p class="text-lg">Engineering. Reviews. Tutorials.</p>
+   </h2>
 
-      <h4 class="tracking-wider">Engineering. Reviews. Tutorials.</h4>
     </div>
 
     <div
