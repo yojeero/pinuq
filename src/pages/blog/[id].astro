@@ -2,6 +2,8 @@
 import { Image } from "astro:assets";
 import { getCollection, render } from "astro:content";
 import FormattedDate from "@/components/FormattedDate.astro";
+import Footer from "@/components/landing/Footer.astro";
+import Navigation from "@/components/Navigation.astro";
 import Prose from "@/components/Prose.astro";
 import siteConfig, { team } from "@/data/site-config";
 import type { BlogPost } from "@/data/types";
@@ -77,21 +79,25 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
   tags={tags}
   customSchemas={[blogPostingSchema]}
 >
-  <div class="max-w-4xl mx-auto w-full py-12">
+  <Navigation />
+
+    <section class="w-full mx-auto bg-background">
+
+  <div class="mx-auto w-full py-12">
     <h2
-      class="font-body leading-8 tracking-wide text-3xl lg:text-4xl text-center dark:text-mist"
+      class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide text-center"
     >
       {title}
     </h2>
   </div>
 
-  <div class="flex w-full max-w-3xl mx-auto items-center my-4">
-    <div class="w-full flex items-center gap-4">
+  <div class="flex w-full max-w-5xl mx-auto items-center my-4">
+    <div class="flex items-center gap-4">
       {authorAvatar && (
   <Image
     src={authorAvatar}
     alt={authorName}
-    class="h-12 w-12 rounded-full object-cover object-top bg-amber-400"
+    class="h-12 w-12 rounded-full object-cover"
   />
 )}
       <p class="text-xs tracking-tighter">
@@ -100,7 +106,7 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
     </div>
 
     <div
-      class="flex w-fit px-4 text-[10px] uppercase items-end tracking-widest text-foreground"
+      class="flex w-fit px-4 text-xs uppercase tracking-widest text-teal-600"
     >
       {primaryTag && <a href={`/tags/${slugify(primaryTag)}/`}>{primaryTag}</a>}
     </div>
@@ -124,7 +130,7 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
     {olderPost ? (
       <a
         href={`/blog/${olderPost.id}/`}
-        class="flex flex-col w-fit text-right inline-flex border border-line p-4 hover:text-mist tracking-wide rounded-md shadow-xs"
+        class="flex flex-col w-fit inline-flex border border-teal-600 px-4 py-3 hover:text-rose-600 tracking-wide rounded-md text-right "
       >
         <span class="block text-xs mb-2">&larr; Prev</span>
         <span class="block text-sm capitalize">{olderPost.data.title}</span>
@@ -135,7 +141,7 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
     {newerPost && (
       <a
         href={`/blog/${newerPost.id}/`}
-        class="flex flex-col w-fit text-left inline-flex border border-line p-4 hover:text-mist tracking-wide rounded-md shadow-xs"
+        class="flex flex-col w-fit inline-flex border border-teal-600 px-4 py-3 hover:text-rose-600 tracking-wide rounded-md text-left"
       >
         <span class="block text-xs mb-2">Next &rarr;</span>
         <span class="block text-sm capitalize">{newerPost.data.title}</span>
@@ -143,4 +149,8 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
     )}
   </nav>
 )}
+
+</section>
+
+  <Footer />
 </BaseLayout>
