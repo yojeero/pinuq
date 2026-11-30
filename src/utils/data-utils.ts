@@ -2,10 +2,7 @@ import type { BlogPost, TagData } from "@/data/types";
 import { slugify } from "@/utils/common-utils";
 
 export function sortItemsByDateDesc(itemA: BlogPost, itemB: BlogPost): number {
-  return (
-    new Date(itemB.data.publishDate).getTime() -
-    new Date(itemA.data.publishDate).getTime()
-  );
+  return itemB.data.publishDate.getTime() - itemA.data.publishDate.getTime();
 }
 
 export function getAllTags(posts: BlogPost[]): TagData[] {

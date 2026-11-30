@@ -74,8 +74,8 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
   image={seo?.image ?? ogImage}
   pageType="article"
   lastModified={updatedDate ?? publishDate}
-  publishedTime={publishDate}
-  modifiedTime={updatedDate ?? publishDate}
+  pubDate={publishDate}
+  modDate={updatedDate ?? publishDate}
   tags={tags}
   customSchemas={[blogPostingSchema]}
 >

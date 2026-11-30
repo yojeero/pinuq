@@ -10,7 +10,7 @@ const siteConfig: SiteConfig = {
   title: "PINUQ",
   titleSeparator: "",
   url: siteUrl,
-  description: "Tech Blog",
+  description: "Blog",
   logo: {
     src: "",
     alt: "PINUQ",

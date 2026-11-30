@@ -46,8 +46,8 @@ export interface BaseHeadProps extends Record<string, unknown> {
   twitter?: string;
   image?: Image;
   pageType?: "website" | "article";
-  publishedTime?: Date;
-  modifiedTime?: Date;
+  pubDate?: Date;
+  modDate?: Date;
   tags?: string[];
   noindex?: boolean;
 }

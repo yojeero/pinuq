@@ -2,11 +2,34 @@
 import { getCollection } from "astro:content";
 import Footer from "@/components/landing/Footer.astro";
 import Navigation from "@/components/Navigation.astro";
-import PostListItem from "@/components/PostListItem.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { sortItemsByDateDesc } from "@/utils/data-utils";
 
-const allPosts = (await getCollection("blog")).sort(sortItemsByDateDesc);
+const allPosts = await getCollection("blog");
+const sortedPosts = allPosts.sort(
+  (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf(),
+);
+
+const monthFormatter = new Intl.DateTimeFormat("en-EN", { month: "long" });
+const groupedPosts = new Map<number, Map<string, typeof sortedPosts>>();
+
+for (const post of sortedPosts) {
+  const date = post.data.publishDate;
+  const year = date.getFullYear();
+
+  const rawMonth = monthFormatter.format(date);
+  const month = rawMonth.charAt(0).toUpperCase() + rawMonth.slice(1);
+
+  if (!groupedPosts.has(year)) {
+    groupedPosts.set(year, new Map());
+  }
+
+  const yearGroup = groupedPosts.get(year) ?? new Map();
+  if (!yearGroup.has(month)) {
+    yearGroup.set(month, []);
+  }
+
+  yearGroup.get(month)?.push(post);
+}
 ---
 
 <BaseLayout title="All posts" description="All posts.">
@@ -18,9 +41,31 @@ const allPosts = (await getCollection("blog")).sort(sortItemsByDateDesc);
     >
       Writing
     </h2>
-    <ul class="flex flex-col gap-2">
-      {allPosts.map((post) => <PostListItem post={post} hideTags={false} />)}
-    </ul>
+    {Array.from(groupedPosts.entries()).map(([year, monthsMap]) => (
+  <div class="year-section flex flex-col gap-6 max-w-xl">
+    <h2 class="font-display text-mist-500 text-4xl mt-6">{year}</h2>
+
+    {Array.from(monthsMap.entries()).map(([month, posts]) => (
+      <div class="month-group">
+        <h3 class="font-display py-2 tracking-widest text-amber-600">{month}</h3>
+        <ul>
+          {posts.map((post) => (
+            <li class="py-2 text-mist-700">
+              <time datetime={post.data.publishDate.toISOString()}>
+                {post.data.publishDate.toLocaleDateString("en-EN", {
+                  day: "numeric",
+                  month: "short",
+                })}
+              </time>
+              {" — "}
+              <a class="text-2xl hover:text-blue-600" href={`/blog/${post.id}/`}>{post.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+))}
   </section>
 
   <Footer />
