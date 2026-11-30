@@ -81,48 +81,47 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
 >
   <Navigation />
 
-    <section class="w-full mx-auto bg-background">
+  <section class="w-full mx-auto bg-background">
+    <div class="mx-auto w-full py-12">
+      <h2
+        class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide text-center"
+      >
+        {title}
+      </h2>
+    </div>
 
-  <div class="mx-auto w-full py-12">
-    <h2
-      class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide text-center"
-    >
-      {title}
-    </h2>
-  </div>
-
-  <div class="flex w-full max-w-5xl mx-auto items-center my-4">
-    <div class="flex items-center gap-4">
-      {authorAvatar && (
+    <div class="flex w-full max-w-5xl mx-auto items-center my-4">
+      <div class="flex items-center gap-4">
+        {authorAvatar && (
   <Image
     src={authorAvatar}
     alt={authorName}
     class="h-12 w-12 rounded-full object-cover"
   />
 )}
-      <p class="text-xs tracking-tighter">
-        <FormattedDate date={publishDate} format="short" />
-      </p>
-    </div>
-
-    <div
-      class="flex w-fit px-4 text-xs uppercase tracking-widest text-teal-600"
-    >
-      {primaryTag && <a href={`/tags/${slugify(primaryTag)}/`}>{primaryTag}</a>}
-    </div>
-  </div>
-
-  <div class="mt-10">
-    <article class="min-w-0 w-full max-w-3xl mx-auto">
-      <div id="content">
-        <Prose>
-          <Content />
-        </Prose>
+        <p class="text-xs tracking-tighter">
+          <FormattedDate date={publishDate} format="short" />
+        </p>
       </div>
-    </article>
-  </div>
 
-  {(olderPost || newerPost) && (
+      <div
+        class="flex w-fit px-4 text-xs uppercase tracking-widest text-teal-600"
+      >
+        {primaryTag && <a href={`/tags/${slugify(primaryTag)}/`}>{primaryTag}</a>}
+      </div>
+    </div>
+
+    <div class="mt-10">
+      <article class="min-w-0 w-full max-w-3xl mx-auto">
+        <div id="content">
+          <Prose>
+            <Content />
+          </Prose>
+        </div>
+      </article>
+    </div>
+
+    {(olderPost || newerPost) && (
   <nav
     aria-label="Post navigation"
     class="w-full max-w-5xl mx-auto mt-24 gap-6 flex justify-center border-y text-lg capitalize tracking-wide py-3 text-indigo-400/60"
@@ -149,8 +148,7 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
     )}
   </nav>
 )}
-
-</section>
+  </section>
 
   <Footer />
 </BaseLayout>
