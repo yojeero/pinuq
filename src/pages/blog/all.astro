@@ -35,19 +35,19 @@ for (const post of sortedPosts) {
 <BaseLayout title="All posts" description="All posts.">
   <Navigation />
 
-  <section class="w-full mx-auto max-w-4xl lg:py-32 bg-background">
+  <section class="w-full mx-auto max-w-4xl lg:py-32">
     <h2
       class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8"
     >
       Writing
     </h2>
     {Array.from(groupedPosts.entries()).map(([year, monthsMap]) => (
-  <div class="year-section flex flex-col gap-6 max-w-xl">
+  <div class="flex flex-col gap-6 max-w-xl">
     <h2 class="font-display text-mist-500 text-4xl mt-6">{year}</h2>
 
     {Array.from(monthsMap.entries()).map(([month, posts]) => (
       <div class="month-group">
-        <h3 class="font-display py-2 tracking-widest text-amber-600">{month}</h3>
+        <h3 class="py-2 tracking-widest text-yellow-700">{month}</h3>
         <ul>
           {posts.map((post) => (
             <li class="flex items-baseline py-2 gap-3">

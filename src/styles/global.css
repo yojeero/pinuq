@@ -10,20 +10,18 @@
 @custom-variant dark (&:where(.dark *));
 
 :root {
-  --background: #f4f4f5;
-  --foreground: #272727;
+  --background: #FBF6EA;
+  --foreground: #020617;
 }
 
 .dark {
-  --background: #0c0a09;
-  --foreground: #7c6d67;
+  --background: #0f172a;
+  --foreground: #475569;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-
-  --color-stone: var(--stone);
 }
 
 @layer base {

@@ -13,7 +13,7 @@ const navItems = [
 ---
 
 <section
-  class="grid grid-col-1 md:grid-cols-[auto_1fr] min-h-[700px] bg-background"
+  class="grid grid-col-1 md:grid-cols-[auto_1fr] min-h-[700px]"
 >
   <header class="flex w-full flex-col">
     <div class="flex items-center py-12 justify-between">
@@ -21,7 +21,7 @@ const navItems = [
         {navItems.map((item) => (
   <a
     href={item.href}
-    class="inline-flex items-center gap-2 tracking-wider text-mist-600 hover:text-rose-500 transition-colors duration-300"
+    class="inline-flex items-center gap-2 tracking-wider text-mist-500 hover:text-blue-500 transition-colors duration-300"
   >
     {item.text && <span class="capitalize leading-none">{item.text}</span>}
   </a>
@@ -36,7 +36,7 @@ const navItems = [
         class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide"
       >
         <span class="block">Digital, Apps</span>
-        <span class="block text-foreground/50">&amp; Linux</span>
+        <span class="block text-zinc-500">&amp; Linux</span>
       </h1>
 
       <h2 class="font-display text-2xl tracking-wider py-8">
@@ -45,17 +45,17 @@ const navItems = [
       </h2>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 items-center">
+    <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-6">
       <Image
         src={headImage}
-        alt="head image presentation"
-        class="w-full md:w-96 aspect-video object-cover rounded-lg"
+        alt="head image"
+        class="w-full md:w-96 aspect-16/10 object-cover rounded-lg"
         loading="lazy"
         decoding="async"
       />
 
       <div
-        class="w-fit flex py-2 pl-4 border-l-3 border-amber-500 mt-6 md:mt-0"
+        class="w-fit py-2 pl-4 mt-6 md:mt-0"
       >
         <ArrowLink href="/blog/all" label="start reading" />
       </div>
