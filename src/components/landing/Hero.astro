@@ -8,9 +8,8 @@ import ThemeToggle from "@/components/ThemeToggle.astro";
 const navItems = [
   // { text: "", href: "/", icon: "home" },
   { text: "Home", href: "/" },
-  { text: "About", href: "#about" },
+  { text: "About", href: "#team" },
   { text: "Blog", href: "/blog/all" },
-  { text: "Team", href: "#team" },
 ];
 ---
 
@@ -62,7 +61,7 @@ const navItems = [
       <div
         class="w-fit flex py-2 pl-4 border-l-3 border-amber-500 mt-6 md:mt-0"
       >
-        <ArrowLink href="#about" label="start reading" />
+        <ArrowLink href="/blog/all" label="start reading" />
       </div>
     </div>
   </header>
