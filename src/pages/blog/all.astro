@@ -50,7 +50,7 @@ for (const post of sortedPosts) {
         <h3 class="font-display py-2 tracking-widest text-amber-600">{month}</h3>
         <ul>
           {posts.map((post) => (
-            <li class="flex items-baseline py-2 gap-3 text-mist-700">
+            <li class="flex items-baseline py-2 gap-3">
               <time 
                 class="w-16 shrink-0 tabular-nums" 
                 datetime={post.data.publishDate.toISOString()}
