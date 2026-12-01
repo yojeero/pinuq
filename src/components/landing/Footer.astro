@@ -11,38 +11,43 @@ const currentYear = new Date().getFullYear();
   <div
     class="flex flex-col gap-2 text-slate-600 tracking-wider font-display text-xl"
   >
+    <Image
+      src={logoImage}
+      alt="logotype image"
+      class="w-24 aspect-square object-cover bg-yellow-400 rounded-full overflow-hidden"
+      loading="lazy"
+      decoding="async"
+    />
 
-   <Image
-        src={logoImage}
-        alt="logotype image"
-        class="w-24 aspect-square object-cover bg-yellow-400 rounded-full overflow-hidden"
-        loading="lazy"
-        decoding="async"
-      />
+    <div class="flex items-center gap-2">
+      <a
+        href="https://yojee.vercel.app"
+        target="_blank"
+        aria-label="Web"
+        class="hover:text-slate-400"
+      >
+        <span>@yojeero</span>
+      </a>
+      /
+      <a
+        href="https://github.com/yojeero"
+        target="_blank"
+        aria-label="Github"
+        class="hover:text-slate-400"
+      >
+        <span>github</span>
+      </a>
+      /
 
-  <div class="flex items-center gap-2">
-
-     <a
-      href="https://yojee.vercel.app" target="_blank"
-      aria-label="Web"
-      class="hover:text-slate-400"
-    >
-      <span>@yojeero</span>
-    </a>
-    /
-    <a
-      href="https://github.com/yojeero" target="_blank"
-      aria-label="Github"
-      class="hover:text-slate-400"
-    >
-      <span>github</span>
-    </a>
-    /  
-
-    <a href="/rss.xml" target="_blank" aria-label="RSS" class="hover:text-slate-400">
-      <span>rss</span>
-    </a>
-  </div>
+      <a
+        href="/rss.xml"
+        target="_blank"
+        aria-label="RSS"
+        class="hover:text-slate-400"
+      >
+        <span>rss</span>
+      </a>
+    </div>
   </div>
 
   <div>

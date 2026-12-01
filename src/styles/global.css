@@ -12,10 +12,9 @@
 :root {
   --background: #eaebe5;
   --foreground: #020617;
- 
 }
 
-.dark {  
+.dark {
   --background: #edf1f4;
   --foreground: #363a3d;
 }
