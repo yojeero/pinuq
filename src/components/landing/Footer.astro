@@ -1,4 +1,7 @@
 ---
+import { Image } from "astro:assets";
+import logoImage from "@/assets/images/logo.png";
+
 const currentYear = new Date().getFullYear();
 ---
 
@@ -6,29 +9,40 @@ const currentYear = new Date().getFullYear();
   class="flex flex-col min-h-64 justify-center gap-4 md:flex-row md:items-center md:justify-between md:p-24"
 >
   <div
-    class="flex gap-2 capitalize text-slate-600 tracking-wider font-display text-xl"
+    class="flex flex-col gap-2 text-slate-600 tracking-wider font-display text-xl"
   >
+
+   <Image
+        src={logoImage}
+        alt="logotype image"
+        class="w-24 aspect-square object-cover bg-yellow-400 rounded-full overflow-hidden"
+        loading="lazy"
+        decoding="async"
+      />
+
+  <div class="flex items-center gap-2">
+
+     <a
+      href="https://yojee.vercel.app" target="_blank"
+      aria-label="Web"
+      class="hover:text-slate-400"
+    >
+      <span>@yojeero</span>
+    </a>
+    /
     <a
-      href="https://github.com/yojeero"
+      href="https://github.com/yojeero" target="_blank"
       aria-label="Github"
       class="hover:text-slate-400"
     >
       <span>github</span>
     </a>
-    /
+    /  
 
-    <a
-      href="https://yojee.vercel.app"
-      aria-label="Web"
-      class="hover:text-slate-400"
-    >
-      <span>Yojee</span>
-    </a>
-    /
-
-    <a href="/rss.xml" aria-label="RSS" class="hover:text-slate-400">
+    <a href="/rss.xml" target="_blank" aria-label="RSS" class="hover:text-slate-400">
       <span>rss</span>
     </a>
+  </div>
   </div>
 
   <div>
