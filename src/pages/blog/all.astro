@@ -51,17 +51,20 @@ for (const post of sortedPosts) {
         <ul>
           {posts.map((post) => (
             <li class="flex items-baseline py-2 gap-3">
-              <time 
-                class="w-16 shrink-0 tabular-nums" 
+              <time
+                class="w-16 shrink-0 tabular-nums"
                 datetime={post.data.publishDate.toISOString()}
               >
                 {post.data.publishDate.toLocaleDateString("en-US", {
                   day: "numeric",
                   month: "short",
                 })}
-              </time>        
+              </time>
 
-              <a class="font-display text-lg hover:text-rose-600 font-bold" href={`/blog/${post.id}/`}>                   
+              <a
+                class="font-display text-lg hover:text-rose-600 font-bold"
+                href={`/blog/${post.id}/`}
+              >
                 {post.data.title}
               </a>
             </li>
