@@ -21,29 +21,29 @@ const prevUrl =
     {hasPrev ? (
       <a
         href={prevUrl}
-        class="text-mauve hover:text-foreground transition-colors"
+        class="text-mist-600 transition-colors"
         rel="prev"
       >
         &larr; Previous
       </a>
     ) : (
-      <span class="text-mauve" aria-disabled="true">
+      <span class="text-mist-600" aria-disabled="true">
         &larr; Previous
       </span>
     )}
-    <span class="text-mint">
+    <span class="text-mist-600">
       Page {page.currentPage} of {page.lastPage}
     </span>
     {hasNext ? (
       <a
         href={page.url.next}
-        class="text-mist hover:text-foreground transition-colors"
+        class="text-mist-600 transition-colors"
         rel="next"
       >
         Next &rarr;
       </a>
     ) : (
-      <span class="text-mist" aria-disabled="true">
+      <span class="text-mist-600" aria-disabled="true">
         Next &rarr;
       </span>
     )}
