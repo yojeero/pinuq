@@ -123,7 +123,7 @@ export const GET: APIRoute = async ({ props }) => {
   const resvg = new Resvg(svg);
   const pngBuffer = resvg.render().asPng();
 
-  return new Response(pngBuffer, {
+  return new Response(new Uint8Array(pngBuffer), {
     headers: {
       "Content-Type": "image/png",
       "Cache-Control": "public, max-age=31536000, immutable",
