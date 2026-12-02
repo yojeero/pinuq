@@ -24,7 +24,7 @@ const { posts } = Astro.props;
       <Image
         src={image}
         alt={post.data.title}
-        class="aspect-16/10 w-full object-cover rounded-lg "
+        class="aspect-[16/10] w-full object-cover rounded-lg ring-1 ring-inset ring-black/5"
         loading="lazy"
         decoding="async"
       />
