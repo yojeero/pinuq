@@ -6,38 +6,42 @@ const currentYear = new Date().getFullYear();
 ---
 
 <footer
-  class="flex flex-col min-h-64 justify-center gap-4 md:flex-row md:items-center md:justify-between md:p-24"
+  class="w-full grid min-h-64 gap-4 tracking-[.14em] py-18 place-content-center text-center mx-auto"
 >
+
   <div
-    class="flex flex-col gap-2 text-slate-600 tracking-wider font-display text-xl"
+    class="flex flex-col gap-2"
   >
     <Image
       src={logoImage}
       alt="logotype image"
-      class="w-24 aspect-square object-cover bg-yellow-400 rounded-full overflow-hidden"
+      class="w-24 aspect-square object-cover bg-yellow-400 rounded-full overflow-hidden mx-auto"
       loading="lazy"
       decoding="async"
     />
 
-    <div class="flex items-center gap-2">
+    <div class="flex items-center gap-2 py-6 text-lg font-display">
       <a
         href="https://yojee.vercel.app"
         target="_blank"
         aria-label="Web"
         class="hover:text-slate-400"
       >
-        <span>@yojeero</span>
+        <span>@Yojeero</span>
       </a>
-      /
+
+      <span class="text-mist-600" aria-hidden="true">·</span>
+
       <a
         href="https://github.com/yojeero"
         target="_blank"
         aria-label="Github"
         class="hover:text-slate-400"
       >
-        <span>github</span>
+        <span>Github</span>
       </a>
-      /
+      
+      <span class="text-mist-600" aria-hidden="true">·</span>
 
       <a
         href="/rss.xml"
@@ -45,14 +49,14 @@ const currentYear = new Date().getFullYear();
         aria-label="RSS"
         class="hover:text-slate-400"
       >
-        <span>rss</span>
+        <span>Subscribe - RSS</span>
       </a>
     </div>
   </div>
 
   <div>
-    <p class="py-4 text-xs capitalize">
-      Astro | Bun | Vite | Biome | Tailwind | Pinuq {currentYear}
+    <p class="py-4 text-xs text-slate-500">
+      Astro Blog <span aria-hidden="true">·</span> © {currentYear} Pinuq
     </p>
   </div>
 </footer>
