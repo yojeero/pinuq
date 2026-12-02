@@ -1,11 +1,10 @@
 ---
-import { Image } from "astro:assets";
 import FormattedDate from "@/components/FormattedDate.astro";
 import ArrowLink from "@/components/landing/ArrowLink.astro";
 import type { BlogPost } from "@/data/types";
 
 interface Props {
-  posts: { post: BlogPost; image: ImageMetadata }[];
+  posts: BlogPost[];
 }
 
 const { posts } = Astro.props;
@@ -18,12 +17,14 @@ const { posts } = Astro.props;
   </div>
 
   <div class="grid grid-cols-1 md:grid-cols-2 md:gap-16">
-    {posts.map(({ post, image }) => (
+    {posts.map((post) => (
   <article class="group">
     <a href={`/blog/${post.id}/`} class="block overflow-hidden">
-      <Image
-        src={image}
+      <img
+        src={`/og/${post.id}.png`}
         alt={post.data.title}
+        width="1200"
+        height="750"
         class="aspect-[16/10] w-full object-cover rounded-lg ring-1 ring-inset ring-black/5"
         loading="lazy"
         decoding="async"
