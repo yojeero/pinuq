@@ -10,7 +10,7 @@ import { resolveAvatar } from "@/utils/team-utils";
     <h2 class="font-display text-5xl leading-tight pb-8">Team</h2>
   </div>
 
-  <div class="grid grid-cols-3 gap-x-6 gap-y-10">
+  <div class="grid grid-cols-2 gap-x-6 gap-y-10">
     {team.map((member) => {
   const avatar = resolveAvatar(member.avatar);
   if (!avatar) return null;
