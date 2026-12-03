@@ -1,7 +1,6 @@
 ---
 import { Font } from "astro:assets";
 import { ClientRouter } from "astro:transitions";
-import Analytics from "@vercel/analytics/astro";
 import BaseHead from "@/components/BaseHead.astro";
 import JsonLd from "@/components/JsonLd.astro";
 import siteConfig from "@/data/site-config";
@@ -79,7 +78,6 @@ if (customSchemas.length > 0) {
     <Font cssVariable="--font-playfair" preload />
 
     <JsonLd schema={schemas} />
-    <Analytics />
   </head>
 
   <body>
@@ -90,8 +88,14 @@ if (customSchemas.length > 0) {
       Skip to content
     </a>
 
-    <main id="main" class="blog-grid">
+    <main
+      id="main"
+      class="blog-grid bg-background text-foreground font-body antialiased"
+    >
       <slot />
     </main>
+
+    <!-- vercel analytics -->
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
   </body>
 </html>

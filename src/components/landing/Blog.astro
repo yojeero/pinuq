@@ -36,7 +36,9 @@ const { posts } = Astro.props;
     <div class="p-3 mb-3 justify-evenly flex flex-col">
       <h3 class="font-display text-3xl leading-12">{post.data.title}</h3>
 
-      <p class="line-clamp-3 py-4">{post.data.excerpt}</p>
+      <p class="line-clamp-3 py-4 text-gray-600 dark:text-gray-400">
+        {post.data.excerpt}
+      </p>
 
       <ArrowLink href={`/blog/${post.id}/`} label="read more" />
     </div>
@@ -45,7 +47,7 @@ const { posts } = Astro.props;
   </div>
 
   <div
-    class="flex w-fit items-center p-4 border border-slate-300 rounded-lg mt-4"
+    class="flex w-fit items-center p-4 border border-gray-300 dark:border-gray-700/80 rounded-lg mt-4"
   >
     <div class="flex gap-2" aria-hidden="true">
       <span class="h-2 w-2 rounded-full bg-blue-500" />

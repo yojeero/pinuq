@@ -10,13 +10,13 @@
 @custom-variant dark (&:where(.dark *));
 
 :root {
-  --background: #eaebe5;
-  --foreground: #020617;
+  --foreground: var(--color-gray-900);
+  --background: color-mix(in oklab, var(--color-olive-300) 50%, white);
 }
 
 .dark {
-  --background: #edf1f4;
-  --foreground: #363a3d;
+  --background: var(--color-gray-900);
+  --foreground: var(--color-gray-400);
 }
 
 @theme inline {
@@ -31,15 +31,12 @@
     box-sizing: border-box;
   }
 
-  body {
-    @apply bg-background text-foreground font-body;
-  }
-
   html,
   body {
-    margin: 0;
-    padding: 0;
     width: 100%;
+    min-height: 100%;
+
+    @apply bg-background text-foreground font-body antialiased m-0 p-0;
   }
 
   button:not(:disabled),
@@ -55,21 +52,21 @@
   h6 {
     text-wrap: balance;
   }
-}
 
-/* for hide # in the .mdx */
-h1 a,
-h2 a,
-h3 a,
-h4 a {
-  display: none;
-}
+  /* for hide # in the .mdx */
+  h1 a,
+  h2 a,
+  h3 a,
+  h4 a {
+    display: none;
+  }
 
-h2 .anchor-link {
-  display: none;
-}
-h2:hover .anchor-link {
-  display: inline;
+  h2 .anchor-link {
+    display: none;
+  }
+  h2:hover .anchor-link {
+    display: inline;
+  }
 }
 
 /* ------------------------------ */

@@ -16,7 +16,7 @@ const navItems = [
       {navItems.map((item) => (
   <a
     href={item.href}
-    class="inline-flex items-center gap-2 tracking-wider text-mist-600 hover:text-rose-600 transition-colors duration-300"
+    class="inline-flex items-center gap-2 tracking-wider dark:text-gray-400 hover:text-rose-600 transition-colors duration-300"
   >
     {item.text && <span class="capitalize leading-none">{item.text}</span>}
   </a>
@@ -42,7 +42,7 @@ const navItems = [
     <Image
       src={officeImage}
       alt="head image presentation"
-      class="w-full aspect-[16/10] object-cover rounded-lg mx-auto border border-white/50 overflow-hidden"
+      class="w-full aspect-[16/10] object-cover rounded-lg mx-auto ring ring-inset ring-gray-800/40 overflow-hidden"
       loading="lazy"
       decoding="async"
     />
