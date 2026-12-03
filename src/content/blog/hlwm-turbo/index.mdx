@@ -10,12 +10,12 @@ tags:
 
 import { Image } from 'astro:assets';
 import image1 from './1.webp';
-import image2 from './2.webp'; 
+import image2 from './2.webp';   
 
-<div class="grid grid-cols-2 gap-4">
-  <Image src={image1} alt="hlwm-turbo" />
-  <Image src={image2} alt="hlwm-turbo" />
-</div>   
+<div class="grid grid-cols-1 md:grid-cols-2 gap-2 not-prose">
+  <Image src={image1} alt="hlwm-turbo" class="w-full aspect-[16/10] object-cover border border-white rounded-lg overflow-hidden shadow-xs" />
+  <Image src={image2} alt="hlwm-turbo" class="w-full aspect-[16/10] object-cover border border-white rounded-lg overflow-hidden shadow-xs" />
+</div>
 
 #### Main
 

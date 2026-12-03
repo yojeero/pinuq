@@ -9,18 +9,15 @@ tags:
 ---
 
 import { Image } from 'astro:assets';
-import BlogImage from '../../../components/BlogImage.astro';
 import image1 from './cream.webp';
-import image2 from './moka.webp';
+import image2 from './moka.webp'; 
 
-### Alpen - the light color scheme.   
+<div class="grid grid-cols-1 gap-2 not-prose">
+  <Image src={image1} alt="theme" class="w-full aspect-[16/10] object-cover border border-white rounded-lg overflow-hidden shadow-xs" />
+  <Image src={image2} alt="theme" class="w-full aspect-[16/10] object-cover border border-white rounded-lg overflow-hidden shadow-xs" />
+</div>
 
-<BlogImage 
-  src={image1} 
-  alt="sublime" 
-  zoom={250} 
-  position="top-left" 
-/>
+### Alpen - the light color scheme. 
 
 Install using Package Control   
 
@@ -31,16 +28,7 @@ Install using Package Control
 
 > [Alpen](https://github.com/yojeero/alpen_sublime) download from the GitHub.   
 
------   
-
 ### Lotus - the dark color scheme.   
-
-<BlogImage 
-  src={image2} 
-  alt="sublime" 
-  zoom={250} 
-  position="top-left" 
-/>
 
 Install using Package Control   
 

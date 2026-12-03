@@ -9,18 +9,15 @@ tags:
 ---  
 
 import { Image } from 'astro:assets';
-import BlogImage from '../../../components/BlogImage.astro';
 import image1 from './cream.webp';
-import image2 from './moka.webp';
+import image2 from './moka.webp'; 
+
+<div class="grid grid-cols-1 gap-2 not-prose">
+  <Image src={image1} alt="theme" class="w-full aspect-[16/10] object-cover border border-white rounded-lg overflow-hidden shadow-xs" />
+  <Image src={image2} alt="theme" class="w-full aspect-[16/10] object-cover border border-white rounded-lg overflow-hidden shadow-xs" />
+</div>
 
 ### Cream - the light theme.   
-
-<BlogImage 
-  src={image1} 
-  alt="sublime" 
-  zoom={250} 
-  position="top-left" 
-/>
 
 Go [Marketplace](https://marketplace.visualstudio.com/items?itemName=Yojeero.cream) and click `install` button.   
 
@@ -28,16 +25,7 @@ Open VSCode extensions panel and Search for `Cream` theme.
 
 > [Cream VSCode](https://github.com/yojeero/cream_vscode) download from the  GitHub.   
 
------   
-
 ### Moka - the dark theme.   
-
-<BlogImage 
-  src={image2} 
-  alt="sublime" 
-  zoom={250} 
-  position="top-left" 
-/> 
 
 Go [Marketplace](https://marketplace.visualstudio.com/items?itemName=Yojeero.moka) and click `install` button.   
 
