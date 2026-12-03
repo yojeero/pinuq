@@ -19,16 +19,14 @@ const { posts } = Astro.props;
   <div class="grid grid-cols-1 md:grid-cols-2 md:gap-16">
     {posts.map((post) => (
   <article class="group">
-    <a href={`/blog/${post.id}/`} class="block overflow-hidden">
-      <img
+    <a href={`/blog/${post.id}/`} class="not-prose">
+        <img
         src={`/og/${post.id}.png`}
-        alt={post.data.title}
-        width="1200"
-        height="750"
-        class="aspect-[16/10] w-full object-cover rounded-lg ring-1 ring-inset ring-black/5"
+        alt={post.data.title}      
+        class="aspect-[16/10] w-full object-cover overflow-hidden"
         loading="lazy"
         decoding="async"
-      />
+      />     
     </a>
 
     <p class="text-xs p-3">
