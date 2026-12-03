@@ -59,7 +59,7 @@ export const GET: APIRoute = async ({ props }) => {
   const bgRectY = rand() * height * 0.3 + height * 0.2;
   const bgRectW = rand() * 200 + 150;
   const bgRectH = rand() * 200 + 150;
-  const bgRectRotation = (Math.floor(rand() * 4) * 15) - 22;
+  const bgRectRotation = Math.floor(rand() * 4) * 15 - 22;
   const bgRectColor = rand() > 0.5 ? dark : highlight;
   shapesSvg += `<rect x="${bgRectX}" y="${bgRectY}" width="${bgRectW}" height="${bgRectH}" fill="${bgRectColor}" opacity="0.85" transform="rotate(${bgRectRotation} ${bgRectX + bgRectW / 2} ${bgRectY + bgRectH / 2})" />`;
 
