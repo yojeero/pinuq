@@ -11,7 +11,6 @@ Features 🧼
 - Astro based   
 - Clean UI   
 - Light / Dark theme   
-- Post cover autogenerating   
 
 #### Tech Stack
 ```

@@ -20,34 +20,30 @@ const { posts } = Astro.props;
   ></div>
 
   <div class="grid w-full max-w-6xl mx-auto p-8 m-24">
-
     <div>
       <p class="text-xs uppercase">from the blog</p>
       <h2 class="font-display text-5xl leading-tight pb-8">Journal</h2>
     </div>
 
-   <div class="grid grid-cols-1 md:grid-cols-3 md:gap-6">
-
+    <div class="grid grid-cols-1 md:grid-cols-3 md:gap-6">
       {posts.map((post, i) => (
+  <a href={`/blog/${post.id}/`} class="block overflow-hidden">
+    <article
+      class:list={[
+        "w-full text-xs tracking-widest rounded-2xl border border-gray-300 dark:border-gray-700/80 mt-4 p-8",
+        i === 0 ? "pt-6" : "",
+      ]}
+    >
+      <p>
+        <FormattedDate date={post.data.publishDate} format="short" />
+      </p>
 
-<a href={`/blog/${post.id}/`} class="block overflow-hidden">
-  <article
-    class:list={[
-      "w-full text-xs tracking-widest rounded-2xl border border-gray-300 dark:border-gray-700/80 mt-4 p-8",
-      i === 0 ? "pt-6" : "",
-    ]}
-  >
-    <p>
-      <FormattedDate date={post.data.publishDate} format="short" />
-    </p>
+      <h3 class="font-display text-3xl leading-12">{post.data.title}</h3>
 
-    <h3 class="font-display text-3xl leading-12">{post.data.title}</h3>
-
-    <p class="text-gray-600 dark:text-gray-400">{post.data.excerpt}</p>
-  </article>
+      <p class="text-gray-600 dark:text-gray-400">{post.data.excerpt}</p>
+    </article>
   </a>
 ))}
-
     </div>
 
     <div
@@ -65,7 +61,5 @@ const { posts } = Astro.props;
         class="group inline-flex items-center ml-3"
       />
     </div>
-
-    </div>
-
+  </div>
 </section>
