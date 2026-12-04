@@ -1,35 +1,21 @@
 ---
 import { Image } from "astro:assets";
-import headImage from "@/assets/images/head.webp";
-import topImage from "@/assets/images/top.webp";
+import heroImage from "@/assets/images/head.webp";
 import ArrowLink from "@/components/landing/ArrowLink.astro";
-import ThemeToggle from "@/components/ThemeToggle.astro";
-
-const navItems = [
-  { text: "Home", href: "/" },
-  { text: "About", href: "#team" },
-  { text: "Blog", href: "/blog/all" },
-];
 ---
 
-<section class="grid grid-col-1 md:grid-cols-[auto_1fr] min-h-[700px]">
-  <header class="flex w-full flex-col">
-    <div class="flex items-center py-12 justify-between">
-      <nav aria-label="Navigation" class="flex items-center gap-8">
-        {navItems.map((item) => (
-  <a
-    href={item.href}
-    class="inline-flex items-center gap-2 tracking-wider dark:text-gray-400 hover:text-rose-600 transition-colors duration-300"
+<section
+  class="relative z-0 w-full bg-background/80 border-b border-gray-200/70 dark:border-gray-800 transition-colors"
+>
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute z-10 overflow-hidden inset-x-0 top-0 h-[32rem] sm:h-[38rem] ambient-light dark:ambient-dark"
+  ></div>
+
+  <div
+    class="w-full max-w-6xl mx-auto gap-8 shadow-lg ring-1 ring-gray-900/5 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm dark:ring-white/10 p-8 m-24 grid grid-col-1 md:grid-cols-[2fr_1fr] items-center rounded-2xl"
   >
-    {item.text && <span class="capitalize leading-none">{item.text}</span>}
-  </a>
-))}
-      </nav>
-
-      <ThemeToggle />
-    </div>
-
-    <div class="flex-1 justify-center flex flex-col mx-auto text-center">
+    <div class="flex-1 justify-center flex flex-col mx-auto text-center gap-8">
       <h1
         class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide"
       >
@@ -39,32 +25,25 @@ const navItems = [
 
       <h2 class="font-display text-2xl tracking-wider py-8">
         Software, mobile apps and tech.
-        <p class="text-lg">Engineering. Reviews. Tutorials.</p>
+        <p class="text-lg py-1">Engineering. Reviews. Tutorials.</p>
       </h2>
+
+      <div
+        class="w-fit flex items-center mx-auto p-8 border-y border-gray-300 dark:border-gray-700/80"
+      >
+        <ArrowLink href="/blog/all" label="A practitioner’s journal" />
+      </div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-6">
+    <div class="flex items-center w-full aspect-[4/5] h-120">
       <Image
-        src={headImage}
+        src={heroImage}
         alt="head image"
-        class="w-full md:w-96 aspect-[16/10] object-cover rounded-sm ring ring-inset ring-gray-800/40 overflow-hidden"
+        class="w-full h-full rounded-2xl object-cover overflow-hidden"
         loading="lazy"
         decoding="async"
         fetchpriority="high"
       />
-
-      <div class="w-fit py-2 pl-4 mt-6 md:mt-0">
-        <ArrowLink href="/blog/all" label="A practitioner’s journal" />
-      </div>
     </div>
-  </header>
-
-  <Image
-    src={topImage}
-    alt="workspace"
-    class="hidden md:flex object-cover h-full rounded-b-sm ring ring-inset ring-gray-800/40 overflow-hidden"
-    loading="eager"
-    decoding="async"
-    fetchpriority="high"
-  />
+  </div>
 </section>

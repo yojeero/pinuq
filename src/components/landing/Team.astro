@@ -1,33 +1,65 @@
 ---
 import { Image } from "astro:assets";
+import ArrowLink from "@/components/landing/ArrowLink.astro";
 import { team } from "@/data/site-config";
 import { resolveAvatar } from "@/utils/team-utils";
 ---
 
-<section id="team" class="pb-8">
-  <div>
-    <p class="text-xs uppercase">our</p>
-    <h2 class="font-display text-5xl leading-tight pb-8">Team</h2>
-  </div>
+<section
+  id="team"
+  class="relative z-0 w-full bg-background/80 border-b border-gray-200/70 dark:border-gray-800 transition-colors"
+>
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute z-10 overflow-hidden inset-x-0 top-0 h-[32rem] sm:h-[38rem] ambient-light dark:ambient-dark"
+  ></div>
 
-  <div class="grid grid-cols-2 gap-x-6 gap-y-10">
-    {team.map((member) => {
+  <div class="grid w-full max-w-6xl mx-auto p-8 m-24">
+    <div>
+      <p class="text-xs uppercase">our</p>
+      <h2 class="font-display text-5xl leading-tight pb-8">Team</h2>
+    </div>
+
+    <div class="w-full grid gap-x-6 gap-y-12 grid-col-1 md:grid-cols-4">
+      {team.map((member) => {
   const avatar = resolveAvatar(member.avatar);
   if (!avatar) return null;
   return (
-    <div class="group text-left tracking-wider">
+    <div class="grid w-full rounded-2xl shadow-lg ring-1 ring-gray-900/5 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm dark:ring-white/10">
       <Image
         src={avatar}
         alt={member.name}
-        class="w-auto aspect-[16/10] object-cover rounded-sm ring ring-inset ring-gray-800/40 overflow-hidden"
+        class="aspect-square object-cover rounded-t-2xl"
         loading="lazy"
         decoding="async"
       />
 
-      <p class="text-lg mt-3">{member.name}</p>
-      <p class="text-sm leading-4 py-1">{member.role}</p>
+      <div class="flex flex-col items-center justify-center text-center tracking-wider text-xs px-2 py-8">
+        <p class="text-lg">{member.name}</p>
+        <p class="py-1">{member.role}</p>
+      </div>
     </div>
   );
 })}
+
+      <div
+        class="w-full grid col-span-1 md:col-span-3 p-8 bg-olive-300/30 dark:bg-gray-800/30 rounded-2xl shadow-lg"
+      >
+        <h2 class="font-display text-5xl leading-tight py-8">About Us</h2>
+
+        <p class="leading-7">
+          Pinuq is a tech blog covering digital products, mobile apps and the
+          Linux ecosystem. We write about engineering, tooling and the open
+          source projects we build and use every day.
+        </p>
+
+        <p class="py-8 leading-7">
+          Our goal is to share practical, hands-on knowledge — from Android and
+          Kotlin to the frontend and the command line.
+        </p>
+
+        <ArrowLink href="/blog/all" label="Latest Writing" class="py-4" />
+      </div>
+    </div>
   </div>
 </section>

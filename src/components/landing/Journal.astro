@@ -1,5 +1,6 @@
 ---
 import FormattedDate from "@/components/FormattedDate.astro";
+import ArrowLink from "@/components/landing/ArrowLink.astro";
 import type { BlogPost } from "@/data/types";
 
 interface Props {
@@ -9,17 +10,30 @@ interface Props {
 const { posts } = Astro.props;
 ---
 
-<div id="journal" class="flex-1 justify-evenly md:p-4 pt-10">
-  <div>
-    <p class="text-xs uppercase">from the blog</p>
-    <h2 class="font-display text-5xl leading-tight pb-8">Journal</h2>
-  </div>
+<section
+  id="journal"
+  class="relative z-0 w-full bg-background/80 border-b border-gray-200/70 dark:border-gray-800 transition-colors"
+>
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute z-10 overflow-hidden inset-x-0 top-0 h-[32rem] sm:h-[38rem] ambient-light dark:ambient-dark"
+  ></div>
 
-  <div class="w-full max-w-fit">
-    {posts.map((post, i) => (
+  <div class="grid w-full max-w-6xl mx-auto p-8 m-24">
+
+    <div>
+      <p class="text-xs uppercase">from the blog</p>
+      <h2 class="font-display text-5xl leading-tight pb-8">Journal</h2>
+    </div>
+
+   <div class="grid grid-cols-1 md:grid-cols-3 md:gap-6">
+
+      {posts.map((post, i) => (
+
+<a href={`/blog/${post.id}/`} class="block overflow-hidden">
   <article
     class:list={[
-      "text-xs tracking-widest rounded-lg border border-gray-300 dark:border-gray-700/80 mt-4 p-8",
+      "w-full text-xs tracking-widest rounded-2xl border border-gray-300 dark:border-gray-700/80 mt-4 p-8",
       i === 0 ? "pt-6" : "",
     ]}
   >
@@ -31,6 +45,27 @@ const { posts } = Astro.props;
 
     <p class="text-gray-600 dark:text-gray-400">{post.data.excerpt}</p>
   </article>
+  </a>
 ))}
-  </div>
-</div>
+
+    </div>
+
+    <div
+      class="flex w-fit items-center p-4 border border-gray-300 dark:border-gray-700/80 rounded-lg mt-8"
+    >
+      <div class="flex gap-2" aria-hidden="true">
+        <span class="h-2 w-2 rounded-full bg-blue-500" />
+        <span class="h-2 w-2 rounded-full bg-blue-300" />
+        <span class="h-2 w-2 rounded-full bg-blue-500" />
+      </div>
+
+      <ArrowLink
+        href="/blog/all"
+        label="all writings"
+        class="group inline-flex items-center ml-3"
+      />
+    </div>
+
+    </div>
+
+</section>
