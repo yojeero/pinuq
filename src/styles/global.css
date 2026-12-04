@@ -73,12 +73,6 @@
 /* user styles
 /* ------------------------------ */
 
-.baseLayout.astro {
-  row-gap: clamp(2rem, 4vw, 4rem);
-
-  @apply px-6;
-}
-
 .ambient-light {
   background:
     radial-gradient(
