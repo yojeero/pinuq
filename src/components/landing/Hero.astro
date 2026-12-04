@@ -13,7 +13,7 @@ import ArrowLink from "@/components/landing/ArrowLink.astro";
   ></div>
 
   <div
-    class="w-full max-w-6xl mx-auto gap-8 shadow-lg ring-1 ring-gray-900/5 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm dark:ring-white/10 p-8 m-24 grid grid-col-1 md:grid-cols-[2fr_1fr] items-center rounded-2xl"
+    class="w-full max-w-6xl mx-auto gap-8 shadow-lg ring-1 ring-gray-900/5 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm dark:ring-white/10 p-8 grid grid-col-1 md:grid-cols-[2fr_1fr] items-center rounded-2xl my-4 md:my-24"
   >
     <div class="flex-1 justify-center flex flex-col mx-auto text-center gap-8">
       <h1
@@ -35,11 +35,11 @@ import ArrowLink from "@/components/landing/ArrowLink.astro";
       </div>
     </div>
 
-    <div class="flex items-center w-full aspect-[4/5] h-120">
+    <div class="flex items-center w-full aspect-[4/5] min-h-120">
       <Image
         src={heroImage}
         alt="head image"
-        class="w-full h-full rounded-2xl object-cover overflow-hidden"
+        class="h-full rounded-2xl object-cover overflow-hidden"
         loading="lazy"
         decoding="async"
         fetchpriority="high"
