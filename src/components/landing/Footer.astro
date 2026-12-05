@@ -8,72 +8,80 @@ const currentYear = new Date().getFullYear();
 
 <footer
   id="footer"
-  class="w-full flex flex-col tracking-[.14em] gap-4 py-48 justify-center text-center mx-auto bg-background/80"
+  class="w-full flex flex-col py-42 justify-center text-center mx-auto border-t border-gray-100 dark:border-gray-800 bg-background dark:bg-gray-900 transition-colors"
 >
-  <div class="flex flex-col gap-4">
+  <div
+    class="flex flex-col gap-8 justify-center items-center mx-auto max-w-3xl px-4"
+  >
     <Image
       src={logoImage}
       alt="logotype image"
-      class="w-24 aspect-square object-cover bg-yellow-400 rounded-full overflow-hidden mx-auto"
+      class="w-28 aspect-square object-cover bg-yellow-500 rounded-full overflow-hidden mx-auto"
       loading="lazy"
       decoding="async"
     />
 
-    <div class="flex mx-auto items-center gap-2 py-6 text-lg font-display">
+    <p
+      class="flex flex-wrap justify-center items-center gap-3 py-8 text-lg font-display"
+    >
       <a
         href="https://github.com/yojeero"
         target="_blank"
+        rel="noopener noreferrer"
         aria-label="Github"
-        class="hover:text-slate-400"
+        class="hover:text-slate-400 transition-colors"
       >
-        <span>Github</span>
+        Github
       </a>
 
-      <span class="text-mist-600" aria-hidden="true">·</span>
+      <span class="text-gray-500" aria-hidden="true">·</span>
 
       <a
-        href="https://yojee.vercel.app"
+        href="https://yojee.vercel.app/"
         target="_blank"
-        aria-label="Web"
-        class="hover:text-slate-400"
+        rel="noopener noreferrer"
+        aria-label="Yojee Homepage"
+        ><Icon
+          name="robot"
+          class="w-6 h-6 text-rose-600 hover:text-indigo-600"
+        /></a
       >
-        <span>@yojeero</span>
-      </a>
 
-      <span class="text-mist-600" aria-hidden="true">·</span>
+      <span class="text-gray-500" aria-hidden="true">·</span>
 
       <a
         href="/rss.xml"
         target="_blank"
         aria-label="RSS"
-        class="hover:text-slate-400"
+        class="hover:text-slate-400 transition-colors"
       >
-        <span>RSS</span>
+        RSS
       </a>
-    </div>
-  </div>
+    </p>
 
-  <p
-    class="w-full flex py-4 items-center gap-2 text-xs text-gray-700 dark:text-gray-400 justify-center"
-  >
-    Run with<a
-      href="https://astro.build/"
-      class="inline-flex items-center text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300"
-      target="_blank"
-      rel="noopener noreferrer"
+    <p
+      class="py-4 flex flex-wrap items-center justify-center gap-1 text-xs text-gray-700 dark:text-gray-400"
     >
-      <Icon
-        name="astro"
-        class="w-5 h-5 text-blue-500 hover:text-indigo-600 px-1"
-      />Astro</a
-    >
-    on<a
-      href="https://vercel.com/"
-      class="text-black dark:text-rose-500 hover:text-indigo-600"
-      target="_blank"
-      rel="noopener noreferrer"
-      >Vercel</a
-    >
-    © {currentYear}
-  </p>
+      <span>Run with</span>
+      <a
+        href="https://astro.build/"
+        class="inline-flex items-center gap-1 text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <Icon name="astro" class="w-5 h-5 text-blue-500" />
+        <span class="font-display">Astro</span>
+      </a>
+      <span>on</span>
+      <a
+        href="https://vercel.com/"
+        class="text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300 font-display"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Vercel
+      </a>
+      <span>© {currentYear}</span>
+    </p>
+  </div>
 </footer>

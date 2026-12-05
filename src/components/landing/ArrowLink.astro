@@ -11,10 +11,10 @@ const { href, label, class: className } = Astro.props;
 <a
   href={href}
   class:list={[
-  "group inline-flex items-center gap-2 whitespace-nowrap text-xs uppercase tracking-[.14em] text-rose-600 hover:text-blue-600",
+  "group inline-flex items-center gap-2 whitespace-nowrap text-xs uppercase tracking-[.14em] rounded-lg bg-amber-500 px-4 py-2.5 text-gray-950 shadow-xs hover:bg-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 transition-colors duration-300",
   className,
 ]}
 >
   <span>{label}</span>
-  <span class="text-mist-500 group-hover:text-rose-600">→</span>
+  <span aria-hidden="true">→</span>
 </a>

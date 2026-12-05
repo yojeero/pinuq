@@ -1,16 +1,13 @@
 ---
 import { Image } from "astro:assets";
-import meetImage from "@/assets/images/talk.webp";
+import meetImage from "@/assets/images/viena.svg";
 ---
 
-<section
-  id="meetup"
-  class="w-full mx-auto aspect-[16/10] h-[700px] max-h-dvh overflow-hidden"
->
+<section id="meetup" class="w-full bg-yellow-400/20 dark:bg-red-900/10">
   <Image
     src={meetImage}
-    alt="workspace about"
-    class="h-full object-cover object-top"
+    alt="meet"
+    class="w-full aspect-video h-200 mx-auto object-cover object-center overflow-hidden"
     loading="lazy"
     decoding="async"
   />

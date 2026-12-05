@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import heroImage from "@/assets/images/head.webp";
+import heroImage from "@/assets/images/book.webp";
 import ArrowLink from "@/components/landing/ArrowLink.astro";
 ---
 
@@ -10,11 +10,10 @@ import ArrowLink from "@/components/landing/ArrowLink.astro";
   <div
     aria-hidden="true"
     class="pointer-events-none absolute z-10 overflow-hidden inset-x-0 top-0 h-[32rem] sm:h-[38rem] ambient-light dark:ambient-dark"
-  >
-</div>
+  ></div>
 
   <div
-    class="w-full max-w-6xl mx-auto shadow-lg ring-1 ring-gray-900/5 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm dark:ring-white/10 p-8 grid grid-col-1 md:grid-cols-[2fr_1fr] items-center rounded-2xl my-4 md:my-24 justify-center gap-8"
+    class="w-full max-w-6xl mx-auto shadow-lg ring-1 ring-gray-900/5 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm dark:ring-white/10 p-8 grid grid-col-1 md:grid-cols-[2fr_1fr] items-center rounded-2xl md:my-24 justify-center gap-8"
   >
     <div class="grid justify-center mx-auto text-center">
       <h1
@@ -32,7 +31,11 @@ import ArrowLink from "@/components/landing/ArrowLink.astro";
       <div
         class="w-fit flex items-center mx-auto p-8 border-y border-gray-300 dark:border-gray-700/80"
       >
-        <ArrowLink href="/blog/all" label="A practitioner’s journal" />
+        <ArrowLink
+          href="/blog/all"
+          label="A practitioner’s journal"
+          class="flex w-fit items-center py-4"
+        />
       </div>
     </div>
 
@@ -40,7 +43,7 @@ import ArrowLink from "@/components/landing/ArrowLink.astro";
       <Image
         src={heroImage}
         alt="head image"
-        class="h-full rounded-2xl object-cover overflow-hidden"
+        class="h-full rounded-2xl object-cover overflow-hidden dark:invert"
         loading="lazy"
         decoding="async"
         fetchpriority="high"
