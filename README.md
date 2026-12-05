@@ -1,21 +1,33 @@
-<img src="preview/d1.webp" width="100%">
+![Pinuq Preview](./preview/d1.webp)
 
-<img src="https://img.shields.io/badge/Pinuq-7678ed?style=for-the-badge" width="40%" alt="Pinuq">   
+[![Pinuq](https://shields.io)](https://vercel.app)
+[![License: MIT](https://shields.io)](./LICENSE)
+[![Astro](https://shields.io)](https://astro.build)
+[![Tailwind CSS](https://shields.io)](https://tailwindcss.com)
+[![TypeScript](https://shields.io)](https://typescriptlang.org)
 
-Features 🧼   
+### Deploy in one click
 
-- Blog in Tech & Lifestyle   
-- 100% Lighthouse Performance   
-- Cloud & Vercel Hosting Ready   
-- Responsive Design   
-- Astro based   
-- Clean UI   
-- Light / Dark theme   
+[![Deploy with Vercel](https://vercel.com)](https://vercel.com)
+[![Deploy to Cloudflare](https://cloudflare.com)](https://cloudflare.com)
+
+### Features 🧼
+
+- Blog in Tech & Lifestyle
+- 100% Lighthouse Performance
+- MDX Support
+- Built-in RSS Feed & Sitemap
+- SEO Ready (`robots.txt` & centralized `site-config.ts`)
+- Cloud & Vercel Hosting Ready
+- Responsive Design
+- Clean UI
+- Light / Dark theme
+- MIT Licensed
 
 #### Tech Stack
-```
+
 Astro | Bun | Vite | Biome | Tailwind CSS | TypeScript
-```   
+
 
 ## Commands
 
