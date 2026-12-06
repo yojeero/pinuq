@@ -1,6 +1,6 @@
 ![Pinuq Preview](./preview/d1.webp)
 
-[![Pinuq](https://img.shields.io/badge/Pinuq-7678ed)](https://github.com/yojeero/pinuq) [![MIT License](https://img.shields.io/badge/MIT%20License-FFFFFF)](#) [![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=fff)](#) [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white)](#) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
+[![Pinuq](https://img.shields.io/badge/Pinuq-7678ed)](https://github.com/yojeero/pinuq) [![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=fff)](#) [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white)](#) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#) [![MIT License](https://img.shields.io/badge/MIT%20License-FFFFFF)](#)
 
 ### Deploy in one click
 

@@ -3,9 +3,9 @@
   "type": "module",
   "version": "2.0.0",
   "author": {
-  "name": "Yojee",
-  "url": "https://github.com/yojeero"
-},
+    "name": "Yojee",
+    "url": "https://github.com/yojeero"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=22.12.0"
