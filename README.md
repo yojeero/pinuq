@@ -1,6 +1,6 @@
 ![Pinuq Preview](./preview/d1.webp)
 
-# Blog `Pinuq` built with Astro.    
+# Blog `Pinuq`.    
 
 ### Deploy in one click
 
