@@ -1,15 +1,12 @@
 ![Pinuq Preview](./preview/d1.webp)
 
-[![Pinuq](https://shields.io)](https://vercel.app)
-[![License: MIT](https://shields.io)](./LICENSE)
-[![Astro](https://shields.io)](https://astro.build)
-[![Tailwind CSS](https://shields.io)](https://tailwindcss.com)
-[![TypeScript](https://shields.io)](https://typescriptlang.org)
+[![Pinuq](https://img.shields.io/badge/Pinuq-7678ed)](https://github.com/yojeero/pinuq) [![MIT License](https://img.shields.io/badge/MIT%20License-FFFFFF)](#) [![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=fff)](#) [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white)](#) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
 
 ### Deploy in one click
 
-[![Deploy with Vercel](https://vercel.com)](https://vercel.com)
-[![Deploy to Cloudflare](https://cloudflare.com)](https://cloudflare.com)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yojeero/pinuq&project-name=personal-blog)
+
+[![Deploy to Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=Cloudflare&logoColor=white)](#)
 
 ### Features 🧼
 
