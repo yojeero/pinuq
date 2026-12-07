@@ -1,4 +1,6 @@
 ---
+import { CpuAi } from "@lucide/astro";
+// import { Cog } from "@lucide/astro";
 import ThemeToggle from "@/components/ThemeToggle.astro";
 
 const navItems = [
@@ -22,11 +24,10 @@ const navItems = [
         aria-label="Pinuq Homepage"
         class="flex h-16 shrink-0 items-center overflow-visible gap-x-2 mr-2"
       >
-        <span
-          class="flex items-center text-gray-300 hover:text-white px-3 bg-rose-800 transition-colors duration-300 rounded-sm p-1"
-          >pinuq</span
-        ></a
-      >
+        <CpuAi
+          class="size-5 text-gray-400 dark:text-blue-500 transition-colors group-hover:text-rose-500 shrink-0"
+        />
+      </a>
 
       {navItems.map((item) => (
   <a
@@ -48,12 +49,11 @@ const navItems = [
     <div
       class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 min-h-11 sm:h-11 py-1.5 sm:py-0 flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-4 gap-y-2 min-w-0"
     >
-      <nav    
+      <nav
         aria-label="Homepage sections"
         class="w-full flex items-center gap-1.5 overflow-x-auto [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden py-0.5 min-w-0 ml-auto justify-end tracking-wider"
       >
-
-         <a
+        <a
           href="/#team"
           title="About"
           class="inline-flex items-center shrink-0 px-2 py-1 rounded-full text-xs transition-all whitespace-nowrap max-w-[220px] truncate text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 font-medium text-gray-600"
@@ -74,7 +74,6 @@ const navItems = [
           class="inline-flex items-center shrink-0 px-2 py-1 rounded-full text-xs transition-all whitespace-nowrap max-w-[220px] truncate hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium"
           ><span class="truncate">Tags</span></a
         >
-
       </nav>
     </div>
   </section>
