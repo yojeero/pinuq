@@ -1,4 +1,4 @@
-![Pinuq Preview](./preview/d1.webp)
+![Pinuq Preview](./preview/d1.png)
 
 # Blog `Pinuq`.    
 
