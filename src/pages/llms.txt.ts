@@ -16,6 +16,7 @@ export async function GET({ site }) {
     `- [Home](${siteUrl}/): Pinuq landing page`,
     `- [Blog](${siteUrl}/blog/all/): All blog posts`,
     `- [Tags](${siteUrl}/tags/): Posts by tag`,
+    `- [Glossary](${siteUrl}/glossary/): Technical glossary with indexed terms and cross-references`,
     "",
     "## Blog posts",
     "",

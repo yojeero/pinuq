@@ -17,6 +17,7 @@ export async function GET({ site }) {
       { title: "Home", url: `${siteUrl}/` },
       { title: "Blog", url: `${siteUrl}/blog/all/` },
       { title: "Tags", url: `${siteUrl}/tags/` },
+      { title: "Glossary", url: `${siteUrl}/glossary/` },
     ],
     posts: posts.map((post) => ({
       title: post.data.title,
