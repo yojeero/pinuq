@@ -2,9 +2,11 @@
 import { getCollection } from "astro:content";
 import type { GetStaticPathsOptions, Page } from "astro";
 
-import BlogListing from "@/components/BlogListing.astro";
+import FormattedDate from "@/components/FormattedDate.astro";
 import Pagination from "@/components/Pagination.astro";
+import siteConfig from "@/data/site-config";
 import type { BlogPost } from "@/data/types";
+import BaseLayout from "@/layouts/BaseLayout.astro";
 import { sortItemsByDateDesc } from "@/utils/data-utils";
 
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
@@ -15,16 +17,41 @@ export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
 type Props = { page: Page<BlogPost> };
 
 const { page } = Astro.props;
-const allPosts = (await getCollection("blog")).sort(sortItemsByDateDesc);
-const categories = [
-  ...new Set(allPosts.flatMap((post) => post.data.tags ?? [])),
-];
+const { data: posts, currentPage } = page;
 ---
 
-<BlogListing
-  posts={page.data}
-  categories={categories}
-  currentPage={page.currentPage}
+<BaseLayout
+  title={currentPage > 1 ? `${siteConfig.titleSeparator} Page ${currentPage}` : ""}
+  description="Explore tech news & lifestyle."
+  mainClass="blog-main"
 >
-  <Pagination page={page} firstPageUrl="/" />
-</BlogListing>
+  <div class="mx-auto max-w-4xl w-full py-[clamp(4rem,6vw,8rem)] px-4 sm:px-6">
+    <header class="mb-12 md:mb-16">
+      <h2
+        class="text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight text-foreground"
+      >
+        Blog
+      </h2>
+    </header>
+
+    <ul class="divide-y divide-line">
+      {posts.map((post: BlogPost) => (
+  <li class="group">
+    <a
+      href={`/blog/${post.id}/`}
+      class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 py-5 sm:py-6"
+    >
+      <h2 class="text-lg sm:text-xl font-medium tracking-wide dark:text-mist">
+        {post.data.title}
+      </h2>
+      <time class="text-sm text-mist whitespace-nowrap shrink-0">
+        <FormattedDate date={post.data.publishDate} format="short" />
+      </time>
+    </a>
+  </li>
+))}
+    </ul>
+
+    <Pagination page={page} firstPageUrl="/" />
+  </div>
+</BaseLayout>

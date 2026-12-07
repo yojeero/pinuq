@@ -5,7 +5,7 @@ const avatars = import.meta.glob<{ default: ImageMetadata }>(
   { eager: true },
 );
 
-const DEFAULT_AVATAR = "yojee.webp";
+const DEFAULT_AVATAR = "team1.webp";
 
 export function resolveAvatar(
   avatar?: ImageMetadata | string,
