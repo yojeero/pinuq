@@ -7,10 +7,10 @@ import {
   Clock,
   Coffee,
   House,
-  Layers,
+  // Layers,
   Mail,
+  Network,
   Rss,
-  // Sitemap,
   SquareText,
   Tag,
   User,
@@ -24,10 +24,8 @@ const currentYear = new Date().getFullYear();
 <footer
   class="relative z-0 border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900 transition-colors text-sm tracking-widest"
 >
-
   <div class="mx-auto max-w-6xl px-6 py-16 sm:py-24 lg:px-8 lg:py-28">
     <div class="grid grid-cols-1 gap-14 xl:grid-cols-12 xl:gap-8">
-
       <div class="xl:col-span-4">
         <a
           href="/"
@@ -50,30 +48,30 @@ const currentYear = new Date().getFullYear();
         class="grid grid-cols-2 gap-x-8 gap-y-10 xl:col-span-8 md:grid-cols-4 lg:grid-cols-4"
       >
         <div>
-
-          <h2 class="font-semibold text-gray-900 dark:text-white">
-            Social
-          </h2>
+          <h2 class="font-semibold text-gray-900 dark:text-white">Social</h2>
 
           <div class="mt-5 grid grid-cols-1 gap-x-4 sm:gap-x-6 gap-y-3.5">
-            <ul class="space-y-3.5"> 
-
-              <li>  
-                <a href="mailto:yojeero@https://gmail.com"
-              target="_blank" rel="noopener noreferrer"
+            <ul class="space-y-3.5">
+              <li>
+                <a
+                  href="mailto:yojeero@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   data-astro-reload
                   class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
-                  <Mail class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0" />
+                  <Mail
+                    class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
+                  />
                   <span>Email</span>
                 </a>
-
               </li>
 
               <li>
                 <a
                   href="https://github.com/yojeero"
-                  target="_blank" rel="noopener noreferrer"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                   <Icon
@@ -87,7 +85,8 @@ const currentYear = new Date().getFullYear();
               <li>
                 <a
                   href="https://dev.to/yojeero"
-                  target="_blank" rel="noopener noreferrer"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                   <Icon
@@ -101,7 +100,8 @@ const currentYear = new Date().getFullYear();
               <li>
                 <a
                   href="https://dribbble.com/yojeero"
-                  target="_blank" rel="noopener noreferrer"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                   <Icon
@@ -111,15 +111,12 @@ const currentYear = new Date().getFullYear();
                   <span>Dribbble</span>
                 </a>
               </li>
-
             </ul>
           </div>
         </div>
 
         <div>
-          <h2 class="font-semibold text-gray-900 dark:text-white">
-            Pinuq
-          </h2>
+          <h2 class="font-semibold text-gray-900 dark:text-white">Pinuq</h2>
 
           <ul class="mt-5 space-y-3.5">
             <li>
@@ -181,14 +178,11 @@ const currentYear = new Date().getFullYear();
                 <span>Projects</span>
               </a>
             </li> -->
-
           </ul>
         </div>
 
         <div>
-          <h2 class="font-semibold text-gray-900 dark:text-white">
-            Feeds
-          </h2>
+          <h2 class="font-semibold text-gray-900 dark:text-white">Feeds</h2>
 
           <ul class="mt-5 space-y-3.5">
             <li>
@@ -229,39 +223,39 @@ const currentYear = new Date().getFullYear();
 
             <li>
               <a
-                href="/"
+                href="/sitemap-index.xml"
                 class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
-                >
-               <Rss class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0" />
+              >
+                <Network
+                  class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
+                />
                 <span>Sitemap</span>
-                </a>
+              </a>
             </li>
 
             <li>
               <a
-                href="/"
+                href="/llms.json"
                 class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
-                >
-               <Bot class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0" />
+              >
+                <Bot
+                  class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
+                />
                 <span>LLM json</span>
-                </a>
-            </li>            
-
+              </a>
+            </li>
           </ul>
-
         </div>
 
         <div>
-
-          <h2 class="font-semibold text-gray-900 dark:text-white">
-            Network
-          </h2>
+          <h2 class="font-semibold text-gray-900 dark:text-white">Network</h2>
 
           <ul class="mt-5 space-y-3.5">
             <li>
               <a
                 href="https://yojee.vercel.app/"
-                target="_blank" rel="noopener noreferrer"
+                target="_blank"
+                rel="noopener noreferrer"
                 class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Armchair
@@ -274,7 +268,8 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="https://pinuq.vercel.app/"
-                target="_blank" rel="noopener noreferrer"
+                target="_blank"
+                rel="noopener noreferrer"
                 class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Coffee
@@ -287,13 +282,14 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="https://www.vercel.com/"
-                target="_blank" rel="noopener noreferrer"
+                target="_blank"
+                rel="noopener noreferrer"
                 class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Icon
-                    name="vercel"
-                    class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
-                  />
+                  name="vercel"
+                  class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
+                />
                 <span>Vercel</span>
               </a>
             </li>
@@ -301,13 +297,14 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="https://dash.cloudflare.com/"
-                target="_blank" rel="noopener noreferrer"
+                target="_blank"
+                rel="noopener noreferrer"
                 class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
-               <Icon
-                    name="cloudflare"
-                    class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
-                  />
+                <Icon
+                  name="cloudflare"
+                  class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
+                />
                 <span>CloudFlare</span>
               </a>
             </li>
@@ -327,7 +324,7 @@ const currentYear = new Date().getFullYear();
           rel="noopener noreferrer"
           aria-label="Yojee Homepage"
           class="text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300 font-display px-1"
-        >Yojee</a
+          >Yojee</a
         >
       </p>
 
@@ -337,8 +334,9 @@ const currentYear = new Date().getFullYear();
         <span>Run with</span>
         <a
           href="https://astro.build/"
-          target="_blank" rel="noopener noreferrer"
-          class="inline-flex items-center gap-1 text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300"      
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1 text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300"
         >
           <Icon name="astro" class="w-5 h-5 text-blue-500" />
           <span class="font-display">Astro</span>
@@ -346,7 +344,8 @@ const currentYear = new Date().getFullYear();
         <span>on</span>
         <a
           href="https://vercel.com/"
-          target="_blank" rel="noopener noreferrer"
+          target="_blank"
+          rel="noopener noreferrer"
           class="text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300 font-display"
         >
           Vercel
