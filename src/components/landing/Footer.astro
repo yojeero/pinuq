@@ -22,7 +22,7 @@ const currentYear = new Date().getFullYear();
 ---
 
 <footer
-  class="relative z-0 border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900 transition-colors"
+  class="relative z-0 border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900 transition-colors text-sm tracking-widest"
 >
 
   <div class="mx-auto max-w-6xl px-6 py-16 sm:py-24 lg:px-8 lg:py-28">
@@ -33,12 +33,12 @@ const currentYear = new Date().getFullYear();
           href="/"
           title="Pinuq - Home"
           aria-label="Pinuq Homepage"
-          class="group inline-block xl:-mt-3"
+          class="group inline-block"
         >
           <Image
             src={logoImage}
             alt="logotype image"
-            class="w-34 aspect-square object-cover bg-yellow-500  overflow-hidden mx-auto squircle rounded-4xl"
+            class="w-34 aspect-square object-cover bg-yellow-500  overflow-hidden mx-auto squircle rounded-2xl"
             loading="lazy"
             decoding="async"
           />
@@ -50,7 +50,8 @@ const currentYear = new Date().getFullYear();
         class="grid grid-cols-2 gap-x-8 gap-y-10 xl:col-span-8 md:grid-cols-4 lg:grid-cols-4"
       >
         <div>
-          <h2 class="text-sm/6 font-semibold text-gray-900 dark:text-white">
+
+          <h2 class="font-semibold text-gray-900 dark:text-white">
             Social
           </h2>
 
@@ -61,7 +62,7 @@ const currentYear = new Date().getFullYear();
                 <a href="mailto:yojeero@https://gmail.com"
               target="_blank" rel="noopener noreferrer"
                   data-astro-reload
-                  class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                  class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                   <Mail class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0" />
                   <span>Email</span>
@@ -73,7 +74,7 @@ const currentYear = new Date().getFullYear();
                 <a
                   href="https://github.com/yojeero"
                   target="_blank" rel="noopener noreferrer"
-                  class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                  class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                   <Icon
                     name="github"
@@ -87,7 +88,7 @@ const currentYear = new Date().getFullYear();
                 <a
                   href="https://dev.to/yojeero"
                   target="_blank" rel="noopener noreferrer"
-                  class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                  class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                   <Icon
                     name="dev"
@@ -101,10 +102,10 @@ const currentYear = new Date().getFullYear();
                 <a
                   href="https://dribbble.com/yojeero"
                   target="_blank" rel="noopener noreferrer"
-                  class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                  class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                   <Icon
-                    name="dev"
+                    name="dribbble"
                     class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
                   />
                   <span>Dribbble</span>
@@ -116,7 +117,7 @@ const currentYear = new Date().getFullYear();
         </div>
 
         <div>
-          <h2 class="text-sm/6 font-semibold text-gray-900 dark:text-white">
+          <h2 class="font-semibold text-gray-900 dark:text-white">
             Pinuq
           </h2>
 
@@ -124,7 +125,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="/"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <House
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -136,7 +137,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="#team"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <User
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -148,7 +149,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="#journal"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Clock
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -160,7 +161,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="/blog/all"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <SquareText
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -169,31 +170,31 @@ const currentYear = new Date().getFullYear();
               </a>
             </li>
 
-            <li>
+            <!-- <li>
               <a
                 href="/"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Layers
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
                 />
                 <span>Projects</span>
               </a>
-            </li>
+            </li> -->
 
           </ul>
         </div>
 
         <div>
-          <h2 class="text-sm/6 font-semibold text-gray-900 dark:text-white">
-            Index &amp; Feeds
+          <h2 class="font-semibold text-gray-900 dark:text-white">
+            Feeds
           </h2>
 
           <ul class="mt-5 space-y-3.5">
             <li>
               <a
                 href="/tags/"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Tag
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -205,7 +206,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="/"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <BookOpen
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -217,7 +218,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="/rss.xml"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Rss
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -229,7 +230,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="/"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                <Rss class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0" />
                 <span>Sitemap</span>
@@ -239,7 +240,7 @@ const currentYear = new Date().getFullYear();
             <li>
               <a
                 href="/"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                 >
                <Bot class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0" />
                 <span>LLM json</span>
@@ -252,7 +253,7 @@ const currentYear = new Date().getFullYear();
 
         <div>
 
-          <h2 class="text-sm/6 font-semibold text-gray-900 dark:text-white">
+          <h2 class="font-semibold text-gray-900 dark:text-white">
             Network
           </h2>
 
@@ -261,7 +262,7 @@ const currentYear = new Date().getFullYear();
               <a
                 href="https://yojee.vercel.app/"
                 target="_blank" rel="noopener noreferrer"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Armchair
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -274,7 +275,7 @@ const currentYear = new Date().getFullYear();
               <a
                 href="https://pinuq.vercel.app/"
                 target="_blank" rel="noopener noreferrer"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Coffee
                   class="size-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-rose-500 shrink-0"
@@ -287,7 +288,7 @@ const currentYear = new Date().getFullYear();
               <a
                 href="https://www.vercel.com/"
                 target="_blank" rel="noopener noreferrer"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                 <Icon
                     name="vercel"
@@ -301,7 +302,7 @@ const currentYear = new Date().getFullYear();
               <a
                 href="https://dash.cloudflare.com/"
                 target="_blank" rel="noopener noreferrer"
-                class="group inline-flex items-center gap-2 text-sm/6 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
+                class="group inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
               >
                <Icon
                     name="cloudflare"
@@ -316,7 +317,7 @@ const currentYear = new Date().getFullYear();
     </div>
 
     <div
-      class="mt-16 border-t border-gray-100 dark:border-gray-800/80 pt-8 sm:mt-20 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 dark:text-gray-400 gap-2 tracking-widest"
+      class="mt-16 border-t border-gray-100 dark:border-gray-800/80 pt-8 sm:mt-20 flex flex-col sm:flex-row items-center justify-between  text-gray-500 dark:text-gray-400 gap-2 text-xs"
     >
       <p>
         <span>© {currentYear}</span>
@@ -325,14 +326,13 @@ const currentYear = new Date().getFullYear();
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Yojee Homepage"
-          class="text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300 font-display"
-        >
-          Yojee</a
+          class="text-black dark:text-rose-500 hover:text-indigo-600 transition-colors duration-300 font-display px-1"
+        >Yojee</a
         >
       </p>
 
       <p
-        class="py-4 flex flex-wrap items-center justify-center gap-1 text-xs text-gray-700 dark:text-gray-400"
+        class="py-4 flex flex-wrap items-center justify-center gap-1  text-gray-700 dark:text-gray-400"
       >
         <span>Run with</span>
         <a
