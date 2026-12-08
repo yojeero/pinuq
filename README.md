@@ -1,8 +1,8 @@
 ![Pinuq Preview](./preview/d1.webp)
 
-# Blog `Pinuq`.    
+# 📝 Blog `Pinuq`     
 
-### Deploy in one click
+### Deploy in one click 👇
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yojeero/pinuq)
 
@@ -45,7 +45,7 @@ All commands are run from the root of the project:
 > [!IMPORTANT]
 > **https://pinuq.vercel.app** — now using in the config files on production.   
 
-When your project gets a different domain name (for example, new.vercel.app)    
+🏷️ When your project gets a different domain name (for example, new.vercel.app)    
 or you connect your own domain, update all 4 locations;    
 otherwise, the incorrect address will remain.   
 > astro.config.mjs   
