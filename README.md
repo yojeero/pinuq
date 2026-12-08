@@ -14,10 +14,12 @@
 - 100% Lighthouse Performance
 - MDX Support
 - Built-in RSS Feed & Sitemap
+- Built-in LLM json
+- Glossary from posts with category
 - SEO Ready (`robots.txt` & centralized `site-config.ts`)
 - Cloud & Vercel Hosting Ready
 - Responsive Design
-- Clean UI
+- Clean UI & simple architecture
 - Light / Dark theme
 - MIT Licensed
 
