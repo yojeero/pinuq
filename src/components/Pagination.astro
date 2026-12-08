@@ -1,46 +1,122 @@
 ---
 import type { Page } from "astro";
+import type { BlogPost } from "@/data/types";
 
-type Props = {
+type ListModeProps = {
   page: Page<unknown>;
   firstPageUrl?: string;
 };
 
-const { page, firstPageUrl } = Astro.props;
-const hasPrev = Boolean(page.url.prev);
-const hasNext = Boolean(page.url.next);
-const prevUrl =
-  page.currentPage === 2 && firstPageUrl ? firstPageUrl : page.url.prev;
+type PostModeProps = {
+  olderPost: BlogPost | null;
+  newerPost: BlogPost | null;
+};
+
+type Props = ListModeProps | PostModeProps;
+
+const props = Astro.props;
+const isListMode = "page" in props;
+const listPage = props.page as unknown as Page<unknown> | null;
+const firstPageUrl = isListMode ? props.firstPageUrl : undefined;
+
+const hasPrev = isListMode
+  ? Boolean(listPage?.url.prev)
+  : Boolean(props.olderPost);
+const hasNext = isListMode
+  ? Boolean(listPage?.url.next)
+  : Boolean(props.newerPost);
+
+const prevUrl = isListMode
+  ? listPage?.currentPage === 2 && firstPageUrl
+    ? firstPageUrl
+    : listPage?.url.prev
+  : props.olderPost
+    ? `/blog/${props.olderPost.id}/`
+    : undefined;
+const nextUrl = isListMode
+  ? listPage?.url.next
+  : props.newerPost
+    ? `/blog/${props.newerPost.id}/`
+    : undefined;
+
+const pageCount = listPage?.lastPage ?? 0;
+
+const currentUrl = listPage?.url.current ?? "";
+const base = currentUrl.replace(/\/\d+\/?$/, "");
+
+const pageHref = (n: number) => {
+  if (n === 1) return firstPageUrl ?? `${base}/`;
+  return `${base}/${n}/`;
+};
 ---
 
 {(hasPrev || hasNext) && (
   <nav
     aria-label="Pagination"
-    class="mt-12 flex items-center justify-between text-sm"
+    class="w-full max-w-lg mx-auto mt-24 flex items-center justify-between gap-4 py-4 px-8 text-sm uppercase tracking-widest rounded-4xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs shadow-2xs"
   >
     {hasPrev ? (
-      <a href={prevUrl} class="text-mist-600 transition-colors" rel="prev">
-        &larr; Previous
+      <a
+        href={prevUrl}
+        class="flex items-center gap-2 text-gray-900 dark:text-green-600 transition-colors hover:text-rose-500"
+        rel="prev"
+        aria-label="Previous page"
+      >
+        <span aria-hidden="true">&larr;</span>
+        <span>Prev</span>
       </a>
     ) : (
-      <span class="text-mist-600" aria-disabled="true">
-        &larr; Previous
+      <span
+        class="flex items-center gap-2 text-slate-300 select-none"
+        aria-disabled="true"
+      >
+        <span aria-hidden="true">&larr;</span>
+        <span>Prev</span>
       </span>
     )}
-    <span class="text-mist-600">
-      Page {page.currentPage} of {page.lastPage}
-    </span>
+
+    {isListMode && (
+      <ul class="flex items-center gap-2 font-semibold tracking-wider">
+        {Array.from({ length: pageCount }, (_, i) => i + 1).map((n) => (
+          <li>
+            {n === listPage?.currentPage ? (
+              <span
+                aria-current="page"
+                class="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900 text-white"
+              >
+                {n}
+              </span>
+            ) : (
+              <a
+                href={pageHref(n)}
+                class="flex h-9 w-9 items-center justify-center rounded-full text-slate-800 transition-colors hover:text-slate-500"
+                aria-label={`Page ${n}`}
+              >
+                {n}
+              </a>
+            )}
+          </li>
+        ))}
+      </ul>
+    )}
+
     {hasNext ? (
       <a
-        href={page.url.next}
-        class="text-mist-600 transition-colors"
+        href={nextUrl}
+        class="flex items-center gap-2 text-gray-900 dark:text-green-600 transition-colors hover:text-rose-600"
         rel="next"
+        aria-label="Next page"
       >
-        Next &rarr;
+        <span>Next</span>
+        <span aria-hidden="true">&rarr;</span>
       </a>
     ) : (
-      <span class="text-mist-600" aria-disabled="true">
-        Next &rarr;
+      <span
+        class="flex items-center gap-2 text-slate-300 select-none"
+        aria-disabled="true"
+      >
+        <span>Next</span>
+        <span aria-hidden="true">&rarr;</span>
       </span>
     )}
   </nav>

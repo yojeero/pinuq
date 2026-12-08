@@ -4,6 +4,7 @@ import { getCollection, render } from "astro:content";
 import FormattedDate from "@/components/FormattedDate.astro";
 import Footer from "@/components/landing/Footer.astro";
 import Navigation from "@/components/landing/Navigation.astro";
+import Pagination from "@/components/Pagination.astro";
 import Prose from "@/components/Prose.astro";
 import siteConfig, { team } from "@/data/site-config";
 import type { BlogPost } from "@/data/types";
@@ -121,33 +122,7 @@ const blogPostingSchema = createBlogPostingSchema(post, postUrl, authorSchema);
       </article>
     </div>
 
-    {(olderPost || newerPost) && (
-  <nav
-    aria-label="Post navigation"
-    class="w-full max-w-5xl mx-auto mt-24 gap-6 flex justify-center border-y text-lg capitalize tracking-wide py-3 text-slate-400"
-  >
-    {olderPost ? (
-      <a
-        href={`/blog/${olderPost.id}/`}
-        class="flex flex-col w-fit inline-flex hover:text-rose-600 text-right"
-      >
-        <span>&larr; Prev</span>
-        <span>{olderPost.data.title}</span>
-      </a>
-    ) : (
-      <span class="hidden sm:block" aria-hidden="true" />
-    )}
-    {newerPost && (
-      <a
-        href={`/blog/${newerPost.id}/`}
-        class="flex flex-col w-fit inline-flex hover:text-rose-600 text-left"
-      >
-        <span>Next &rarr;</span>
-        <span>{newerPost.data.title}</span>
-      </a>
-    )}
-  </nav>
-)}
+    <Pagination olderPost={olderPost} newerPost={newerPost} />
   </section>
 
   <Footer />
