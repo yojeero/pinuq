@@ -58,13 +58,13 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         </div>
 
         <h1
-          class="font-display text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-gray-900 dark:text-white"
+          class="font-display text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight"
         >
           Technical Glossary
         </h1>
 
         <p
-          class="mt-4 text-base sm:text-lg text-gray-600 dark:text-gray-300 max-w-3xl leading-relaxed"
+          class="mt-4 text-base sm:text-lg max-w-3xl leading-relaxed"
         >
           Every acronym, tool, and infrastructure term referenced in articles
           across PINUQ—searchable, filterable by domain, and cross-linked to the
@@ -72,14 +72,13 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         </p>
 
         <p
-          class="mt-2 text-sm text-gray-500 dark:text-gray-400 max-w-3xl leading-relaxed"
+          class="mt-2 text-sm max-w-3xl leading-relaxed"
         >
           The definitions are deliberately concise; the linked articles are
           where the real-world configurations, dotfiles, scripts, and trade-offs
           live.
         </p>
-
-        <!-- Stats Bar (Simulating Blog Post Indexing Results) -->
+  
         <div
           class="mt-8 grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-4 text-xs font-mono tracking-wider"
         >
@@ -87,68 +86,62 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-emerald-500"></span>
-            <span class="font-bold text-gray-900 dark:text-white"
-              >{stats.totalTerms}</span
-            >
-            <span class="text-gray-500 dark:text-gray-400">terms</span>
+            <span class="font-bold"
+              >{stats.totalTerms}</span>
+            <span>terms</span>
           </div>
 
           <div
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-blue-500"></span>
-            <span class="font-bold text-gray-900 dark:text-white"
+            <span class="font-bold"
               >{stats.totalArticlesIndexed}</span
             >
-            <span class="text-gray-500 dark:text-gray-400"
-              >articles indexed</span
-            >
+            <span>articles indexed</span>
           </div>
 
           <div
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-amber-500"></span>
-            <span class="font-bold text-gray-900 dark:text-white"
+            <span class="font-bold"
               >{stats.totalDomains}</span
             >
-            <span class="text-gray-500 dark:text-gray-400">domains</span>
+            <span>domains</span>
           </div>
 
           <div
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-rose-500"></span>
-            <span class="font-bold text-gray-900 dark:text-white"
+            <span class="font-bold"
               >{stats.totalCrossReferences}</span
             >
-            <span class="text-gray-500 dark:text-gray-400"
-              >cross-references</span
-            >
+            <span>cross-references</span>
           </div>
         </div>
       </header>
 
-      <!-- Controls Container  -->
       <div
         class="max-w-6xl mx-auto p-2 md:p-8 bg-white/95 dark:bg-gray-800/80 backdrop-blur-md border-b border-gray-200/75 dark:border-gray-800 transition-colors rounded-2xl mb-8"
       >
-        <!-- Search Box -->
+
         <div class="relative w-full mb-3.5">
           <label for="glossary-search" class="sr-only"
             >Filter glossary terms</label
           >
           <div
-            class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-gray-400 dark:text-gray-500"
+            class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none"
           >
             <Search class="size-4" />
           </div>
           <input
             type="search"
             id="glossary-search"
-            placeholder="Filter glossary terms (e.g. QEMU, Wayland, Arch, UEFI, Git)..."
+            placeholder="Filter glossary terms (e.g. Wayland, Git)..."
             autocomplete="off"
-            class="w-full pl-10 pr-10 sm:pr-20 py-2.5 text-sm rounded-xl border border-gray-200/90 dark:border-gray-700 bg-white/90 dark:bg-gray-900/90 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-hidden focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500 transition-all shadow-2xs"
+            class="w-full pl-10 pr-10 sm:pr-20 py-2.5 text-sm rounded-xl border border-gray-200/90 dark:border-gray-700 bg-white/90 dark:bg-gray-900/90 placeholder-taupe-600 dark:placeholder-taupe-600 focus:outline-hidden focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500 transition-all shadow-2xs"
           >
           <div
             class="absolute inset-y-0 right-0 pr-3 flex items-center gap-1.5"
@@ -157,19 +150,18 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
               id="clear-search-btn"
               type="button"
               aria-label="Clear search"
-              class="hidden p-1 rounded-md text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+              class="hidden p-1 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
             >
               <X class="size-3.5" />
             </button>
             <kbd
-              class="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono font-medium text-gray-400 dark:text-gray-500 bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded select-none"
+              class="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono font-medium bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded select-none"
             >
               /
             </kbd>
           </div>
         </div>
 
-        <!-- Domain / Category Filter Chips -->
         <div
           class="flex items-center flex-wrap gap-1.5 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           id="category-filters"
@@ -179,7 +171,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           <button
             type="button"
             data-category="all"
-            class="active inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider bg-amber-500 text-gray-950 hover:bg-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 transition-colors duration-300 shadow-2xs"
+            class="active inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider bg-amber-500 text-black hover:bg-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 transition-colors duration-300 shadow-2xs"
             role="tab"
             aria-selected="true"
           >
@@ -193,7 +185,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
   <button
     type="button"
     data-category={cat.name}
-    class="category-pill inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider transition-all cursor-pointer bg-white/80 dark:bg-gray-800/60 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white border border-gray-200/80 dark:border-gray-700/80 hover:border-gray-300 dark:hover:border-gray-600"
+    class="category-pill inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider transition-all cursor-pointer bg-white/80 dark:bg-gray-800/60 border border-gray-200/80 dark:border-gray-700/80 hover:border-gray-300 dark:hover:border-gray-600"
     role="tab"
     aria-selected="false"
   >
@@ -203,7 +195,6 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
 ))}
         </div>
 
-        <!-- Alphabetical Jump Bar (A-Z Index) -->
         <nav
           aria-label="Alphabetical Index"
           class="pt-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -220,8 +211,8 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
       data-letter={char}
       class={`letter-jump-link min-w-7 h-7 flex items-center justify-center text-xs font-mono rounded-md transition-all ${
         hasTerms
-          ? "text-gray-700 dark:text-gray-300 hover:bg-white dark:hover:bg-gray-700 hover:text-rose-600 dark:hover:text-rose-400 font-semibold"
-          : "text-gray-300 dark:text-gray-600 pointer-events-none cursor-default opacity-40"
+          ? "hover:bg-white dark:hover:bg-gray-700 hover:text-rose-600 dark:hover:text-rose-400 font-semibold"
+          : "pointer-events-none cursor-default opacity-40"
       }`}
       aria-label={`Jump to letter ${char} (${count} terms)`}
       title={`${char} (${count} terms)`}
@@ -233,28 +224,27 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           </div>
         </nav>
 
-        <!-- Active Filter Status & Reset -->
         <div
-          class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs font-mono tracking-wider text-gray-500 dark:text-gray-400 pt-2.5 px-0.5"
+          class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs font-mono tracking-wider pt-2.5 px-0.5"
         >
           <div>
             Showing
             <span
               id="visible-count"
-              class="font-bold text-gray-900 dark:text-white"
+              class="font-bolde px-1"
               >{stats.totalTerms}</span
             >
             of <span id="total-count">{stats.totalTerms}</span> terms
             <span
               id="filtered-details"
-              class="hidden text-rose-600 dark:text-rose-400 ml-1 font-medium"
+              class="hidden text-rose-600 dark:text-rose-400 font-medium"
             ></span>
           </div>
 
           <button
             id="reset-filters-btn"
             type="button"
-            class="hidden items-center gap-1 text-xs text-rose-600 dark:text-rose-400 hover:underline cursor-pointer"
+            class="hidden items-center gap-1 text-xshover:underline cursor-pointer"
           >
             <RotateCcw class="size-3" />
             <span>Reset filters</span>
@@ -262,7 +252,6 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         </div>
       </div>
 
-      <!-- Term Cards by Alphabetical Sections -->
       <div id="glossary-sections" class="space-y-12">
         {letterGroups.map((group) => {
   const sectionId = `letter-${group.letter === "#" ? "num" : group.letter.toLowerCase()}`;
@@ -272,27 +261,26 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
       class="letter-section scroll-mt-56 sm:scroll-mt-52 md:scroll-mt-44"
       data-section-letter={group.letter}
     >
-      <!-- Section Letter Header -->
+
       <div class="flex items-center justify-between pb-3 mb-6 border-b border-gray-200/80 dark:border-gray-800">
         <div class="flex items-baseline gap-2.5">
-          <h2 class="font-display text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+          <h2 class="font-display text-3xl sm:text-4xl font-bold">
             {group.letter}
           </h2>
-          <span class="letter-badge text-xs font-mono text-gray-400 dark:text-gray-500 font-normal">
+          <span class="letter-badge text-xs font-mono font-normal">
             (<span class="letter-count">{group.terms.length}</span>)
           </span>
         </div>
 
         <a
           href="#glossary-search"
-          class="inline-flex items-center gap-1 text-xs font-mono text-gray-400 dark:text-gray-500 hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
+          class="inline-flex items-center gap-1 text-xs font-mono hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
           aria-label="Back to top"
         >
           <span>↑ Top</span>
         </a>
       </div>
 
-      <!-- Cards Grid -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
         {group.terms.map((term) => (
           <article
@@ -307,10 +295,10 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             data-definition={term.definition.toLowerCase()}
           >
             <div>
-              <!-- Card Top Header: Title, Anchor Copy, Category Badge -->
+     
               <div class="flex flex-wrap items-start justify-between gap-x-3 gap-y-2 mb-2">
                 <div class="flex items-center gap-2 min-w-0">
-                  <h3 class="font-mono text-lg sm:text-2xl font-bold text-gray-900 dark:text-white tracking-tight group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors break-words min-w-0">
+                  <h3 class="font-mono text-lg sm:text-2xl font-bold tracking-tight group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors break-words min-w-0">
                     <a href={`#term-${term.id}`} class="hover:underline">
                       {term.name}
                     </a>
@@ -319,7 +307,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
                     type="button"
                     data-copy-id={term.id}
                     aria-label={`Copy link to ${term.name}`}
-                    class="copy-link-btn opacity-60 sm:opacity-0 group-hover:opacity-100 transition-opacity p-1 text-gray-400 hover:text-gray-900 dark:hover:text-white rounded hover:bg-gray-100 dark:hover:bg-gray-700/60 cursor-pointer"
+                    class="copy-link-btn opacity-60 sm:opacity-0 group-hover:opacity-100 transition-opacity p-1 rounded hover:bg-gray-100 dark:hover:bg-gray-700/60 cursor-pointer"
                     title="Copy permalink"
                   >
                     <Hash class="size-3.5" />
@@ -334,37 +322,31 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
               </div>
 
               <!-- Full Name -->
-              <p class="font-medium text-xs sm:text-sm text-gray-700 dark:text-gray-300 mb-2.5 tracking-wide">
+              <p class="font-medium text-xs sm:text-sm mb-2.5 tracking-wide">
                 {term.fullName}
               </p>
 
               <!-- Aliases (if available) -->
               {term.aliases && term.aliases.length > 0 && (
-                <div class="mb-3 text-[11px] font-mono text-gray-500 dark:text-gray-400">
-                  <span class="text-gray-400 dark:text-gray-500">
-                    Also known as:
-                  </span>{" "}
-                  <span class="text-gray-600 dark:text-gray-300">
-                    {term.aliases.join(", ")}
-                  </span>
+                <div class="mb-3 text-[11px] font-mono">
+                  <span>Also known as: </span>{" "}
+                  <span>{term.aliases.join(", ")}</span>
                 </div>
               )}
 
-              <!-- Definition -->
-              <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400 font-body">
+              <p class="text-sm leading-relaxed font-body">
                 {term.definition}
               </p>
             </div>
 
-            <!-- Cross-references: Mentioned In Articles -->
             {term.posts.length > 0 && (
               <div class="mt-5 pt-4 border-t border-gray-100 dark:border-gray-800/80">
-                <div class="text-[11px] font-mono uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-2.5 flex items-center justify-between gap-2">
+                <div class="text-[11px] font-mono uppercase tracking-widest mb-2.5 flex items-center justify-between gap-2">
                   <span class="flex items-center gap-1.5">
                     <BookOpen class="size-3 text-rose-500" />
                     <span>Mentioned in:</span>
                   </span>
-                  <span class="text-[10px] text-gray-400">
+                  <span class="text-[10px]">
                     {term.posts.length}{" "}
                     {term.posts.length === 1 ? "article" : "articles"}
                   </span>
@@ -375,7 +357,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
                     <li>
                       <a
                         href={post.url}
-                        class="group/post inline-flex items-center gap-2 text-xs text-gray-700 dark:text-gray-300 hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
+                        class="group/post inline-flex items-center gap-2 text-xs hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
                       >
                         <span class="text-rose-500 text-xs font-bold group-hover/post:translate-x-0.5 transition-transform shrink-0">
                           →
@@ -397,20 +379,19 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
 })}
       </div>
 
-      <!-- Zero Results Fallback -->
       <div id="no-results" class="hidden text-center py-20 px-4">
         <div
-          class="inline-flex items-center justify-center size-14 rounded-2xl bg-gray-100 dark:bg-gray-800 text-gray-400 mb-4 border border-gray-200 dark:border-gray-700"
+          class="inline-flex items-center justify-center size-14 rounded-2xl bg-gray-100 dark:bg-gray-800 mb-4 border border-gray-200 dark:border-gray-700"
         >
           <Search class="size-7" />
         </div>
         <h3
-          class="text-xl font-bold text-gray-900 dark:text-white mb-2 font-display"
+          class="text-xl font-bold mb-2 font-display"
         >
           No glossary terms found
         </h3>
         <p
-          class="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto mb-6"
+          class="text-sm max-w-md mx-auto mb-6"
         >
           No terms matched your search query or domain category filter. Try
           clearing your filters or searching for another term.
@@ -418,17 +399,16 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         <button
           id="empty-reset-btn"
           type="button"
-          class="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-mono tracking-wider rounded-xl bg-gray-900 text-white dark:bg-rose-600 dark:text-white hover:bg-gray-800 dark:hover:bg-rose-700 transition-colors shadow-2xs cursor-pointer"
+          class="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-mono tracking-wider rounded-xl bg-gray-900 dark:bg-rose-600 hover:bg-gray-800 dark:hover:bg-rose-700 transition-colors shadow-2xs cursor-pointer"
         >
           <RotateCcw class="size-3.5" />
           <span>Reset all filters</span>
         </button>
       </div>
 
-      <!-- Toast Notification for Copying Anchor Link -->
       <div
         id="copy-toast"
-        class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 z-50 flex items-center justify-center sm:justify-start gap-2 px-4 py-2.5 rounded-xl bg-gray-900 text-white dark:bg-white dark:text-gray-900 text-xs font-mono tracking-wider shadow-lg opacity-0 translate-y-3 pointer-events-none transition-all duration-300"
+        class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 z-50 flex items-center justify-center sm:justify-start gap-2 px-4 py-2.5 rounded-xl bg-gray-900 dark:bg-white text-xs font-mono tracking-wider shadow-lg opacity-0 translate-y-3 pointer-events-none transition-all duration-300"
         role="status"
         aria-live="polite"
       >
