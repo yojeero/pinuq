@@ -27,11 +27,20 @@ const tagsWithCount = tags
 
  <Navigation />
 
-  <section class="w-full max-w-4xl mx-auto px-8 py-8 lg:py-24">
+   <section class="relative z-0 w-full px-8 py-8 lg:py-24">
+    
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] journal-light dark:journal-dark"
+    ></div>
 
-       <h2
+  <div class="w-full max-w-4xl mx-auto">
+
+   <h2
       class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8"
-    >Tags</h2>
+    >
+    Tags
+  </h2>
 
     <p class="text-black dark:text-taupe-500">
       
@@ -81,6 +90,7 @@ const tagsWithCount = tags
   </div>
 )}
     </div>
+  </div>
   </section>
 
     <Footer />
