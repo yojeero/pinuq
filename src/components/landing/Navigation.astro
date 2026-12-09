@@ -10,7 +10,7 @@ const navItems = [
 ---
 
 <header
-  class="relative z-30 bg-background border-b border-gray-200/75 dark:border-gray-800 shadow-2xs dark:shadow-none transition-colors"
+  class="relative z-30 border-b border-gray-200/75 dark:border-gray-800 shadow-2xs dark:shadow-none transition-colors"
 >
   <nav
     aria-label="Main navigation"
@@ -31,7 +31,7 @@ const navItems = [
       {navItems.map((item) => (
   <a
     href={item.href}
-    class="inline-flex items-center justify-start dark:text-gray-400 hover:text-rose-600 transition-colors duration-300 hover:border-b-2 hover:border-rose-600 h-16"
+    class="inline-flex items-center justify-start hover:text-rose-600 transition-colors duration-300 hover:border-b-2 hover:border-rose-600 h-16"
   >
     {item.text && <span class="capitalize leading-none">{item.text}</span>}
   </a>
@@ -50,19 +50,19 @@ const navItems = [
     >
       <nav
         aria-label="Homepage sections"
-        class="w-full flex items-center gap-1.5 overflow-x-auto [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden py-0.5 min-w-0 ml-auto justify-end tracking-wider"
+        class="w-full flex items-center justify-end gap-1.5 overflow-x-auto [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden py-0.5 min-w-0 ml-auto tracking-wider font-medium text-xs"
       >
         <a
           href="/#team"
           title="About"
-          class="inline-flex items-center shrink-0 px-2 py-1 rounded-full text-xs transition-all whitespace-nowrap max-w-[220px] truncate text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 font-medium text-gray-600"
+          class="inline-flex items-center shrink-0 px-2 py-1 rounded-full transition-all whitespace-nowrap max-w-[220px] truncate hover:bg-gray-100 dark:hover:bg-gray-800"
           ><span class="truncate">About</span>
         </a>
 
         <a
           href="#journal"
           title="Projects"
-          class="inline-flex items-center shrink-0 px-2 py-1 rounded-full text-xs transition-all whitespace-nowrap max-w-[220px] truncate bg-amber-100 text-amber-900 dark:bg-gray-800 dark:text-green-500"
+          class="inline-flex items-center shrink-0 px-2 py-1 rounded-full transition-all whitespace-nowrap max-w-[220px] truncate bg-amber-100 text-amber-900 dark:bg-gray-800 dark:text-green-500"
           aria-current="true"
           ><span class="truncate">Projects</span></a
         >
@@ -70,7 +70,7 @@ const navItems = [
         <a
           href="/tags/"
           title="Tags"
-          class="inline-flex items-center shrink-0 px-2 py-1 rounded-full text-xs transition-all whitespace-nowrap max-w-[220px] truncate hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium"
+          class="inline-flex items-center shrink-0 px-2 py-1 rounded-full ttransition-all whitespace-nowrap max-w-[220px] truncate hover:bg-gray-100 dark:hover:bg-gray-800"
           ><span class="truncate">Tags</span></a
         >
       </nav>
