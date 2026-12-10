@@ -63,22 +63,18 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           Technical Glossary
         </h1>
 
-        <p
-          class="mt-4 text-base sm:text-lg max-w-3xl leading-relaxed"
-        >
+        <p class="mt-4 text-base sm:text-lg max-w-3xl leading-relaxed">
           Every acronym, tool, and infrastructure term referenced in articles
           across PINUQ—searchable, filterable by domain, and cross-linked to the
           posts where each term appears.
         </p>
 
-        <p
-          class="mt-2 text-sm max-w-3xl leading-relaxed"
-        >
+        <p class="mt-2 text-sm max-w-3xl leading-relaxed">
           The definitions are deliberately concise; the linked articles are
           where the real-world configurations, dotfiles, scripts, and trade-offs
           live.
         </p>
-  
+
         <div
           class="mt-8 grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-4 text-xs font-mono tracking-wider"
         >
@@ -86,8 +82,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-emerald-500"></span>
-            <span class="font-bold"
-              >{stats.totalTerms}</span>
+            <span class="font-bold">{stats.totalTerms}</span>
             <span>terms</span>
           </div>
 
@@ -95,9 +90,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-blue-500"></span>
-            <span class="font-bold"
-              >{stats.totalArticlesIndexed}</span
-            >
+            <span class="font-bold">{stats.totalArticlesIndexed}</span>
             <span>articles indexed</span>
           </div>
 
@@ -105,9 +98,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-amber-500"></span>
-            <span class="font-bold"
-              >{stats.totalDomains}</span
-            >
+            <span class="font-bold">{stats.totalDomains}</span>
             <span>domains</span>
           </div>
 
@@ -115,9 +106,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
           >
             <span class="size-2 rounded-full bg-rose-500"></span>
-            <span class="font-bold"
-              >{stats.totalCrossReferences}</span
-            >
+            <span class="font-bold">{stats.totalCrossReferences}</span>
             <span>cross-references</span>
           </div>
         </div>
@@ -126,7 +115,6 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
       <div
         class="max-w-6xl mx-auto p-2 md:p-8 bg-white/95 dark:bg-gray-800/80 backdrop-blur-md border-b border-gray-200/75 dark:border-gray-800 transition-colors rounded-2xl mb-8"
       >
-
         <div class="relative w-full mb-3.5">
           <label for="glossary-search" class="sr-only"
             >Filter glossary terms</label
@@ -229,9 +217,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         >
           <div>
             Showing
-            <span
-              id="visible-count"
-              class="font-bolde px-1"
+            <span id="visible-count" class="font-bolde px-1"
               >{stats.totalTerms}</span
             >
             of <span id="total-count">{stats.totalTerms}</span> terms
@@ -261,7 +247,6 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
       class="letter-section scroll-mt-56 sm:scroll-mt-52 md:scroll-mt-44"
       data-section-letter={group.letter}
     >
-
       <div class="flex items-center justify-between pb-3 mb-6 border-b border-gray-200/80 dark:border-gray-800">
         <div class="flex items-baseline gap-2.5">
           <h2 class="font-display text-3xl sm:text-4xl font-bold">
@@ -295,7 +280,6 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             data-definition={term.definition.toLowerCase()}
           >
             <div>
-     
               <div class="flex flex-wrap items-start justify-between gap-x-3 gap-y-2 mb-2">
                 <div class="flex items-center gap-2 min-w-0">
                   <h3 class="font-mono text-lg sm:text-2xl font-bold tracking-tight group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors break-words min-w-0">
@@ -334,9 +318,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
                 </div>
               )}
 
-              <p class="text-sm leading-relaxed font-body">
-                {term.definition}
-              </p>
+              <p class="text-sm leading-relaxed font-body">{term.definition}</p>
             </div>
 
             {term.posts.length > 0 && (
@@ -385,14 +367,10 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         >
           <Search class="size-7" />
         </div>
-        <h3
-          class="text-xl font-bold mb-2 font-display"
-        >
+        <h3 class="text-xl font-bold mb-2 font-display">
           No glossary terms found
         </h3>
-        <p
-          class="text-sm max-w-md mx-auto mb-6"
-        >
+        <p class="text-sm max-w-md mx-auto mb-6">
           No terms matched your search query or domain category filter. Try
           clearing your filters or searching for another term.
         </p>

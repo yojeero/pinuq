@@ -24,60 +24,58 @@ const tagsWithCount = tags
   title="Tags | PINUQ"
   description="Click on any tag to discover related articles and insights."
 >
+  <Navigation />
 
- <Navigation />
-
-   <section class="relative z-0 w-full px-8 py-8 lg:py-24">
-    
+  <section class="relative z-0 w-full px-8 py-8 lg:py-24">
     <div
       aria-hidden="true"
       class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] journal-light dark:journal-dark"
     ></div>
 
-  <div class="w-full max-w-4xl mx-auto">
+    <div class="w-full max-w-4xl mx-auto">
+      <h2
+        class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8"
+      >
+        Tags
+      </h2>
 
-   <h2
-      class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8"
-    >
-    Tags
-  </h2>
+      <p class="text-black dark:text-taupe-500">
+        click on any <span class="text-blue-500">tag</span> to discover related
+        articles and insights.
+      </p>
 
-    <p class="text-black dark:text-taupe-500">
-      
-      click on any <span class="text-blue-500">tag</span> to discover related articles and insights.
-    </p>
-
-    <div class="grid gap-6">
-      <div>
-        <h2 class="font-display text-4xl leading-tight text-taupe-600 mt-12">
-          All Tags ({tagsWithCount.length})
-        </h2>
-        <div class="py-8 flex flex-wrap gap-4">
-          {tagsWithCount.map((tag) => (
+      <div class="grid gap-6">
+        <div>
+          <h2 class="font-display text-4xl leading-tight text-taupe-600 mt-12">
+            All Tags ({tagsWithCount.length})
+          </h2>
+          <div class="py-8 flex flex-wrap gap-4">
+            {tagsWithCount.map((tag) => (
   <a
     href={`/tags/${tag.id}/`}
     class="flex w-fit inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono tracking-wider border shrink-0 bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/20"
   >
-
     <span class="size-2 rounded-full bg-blue-500"></span>
-     <span class="text-xs tracking-widest text-gray-900 dark:text-blue-500 px-2 hover:text-white"
-              >{tag.name}</span
-            >
-    
+    <span class="text-xs tracking-widest text-gray-900 dark:text-blue-500 px-2 hover:text-white">
+      {tag.name}
+    </span>
   </a>
 ))}
+          </div>
         </div>
-      </div>
 
-
-      {tagsWithCount.length > 0 && (
+        {tagsWithCount.length > 0 && (
   <div>
-
-    <h2 class="font-display text-4xl leading-tight mt-8 text-taupe-600">Popular Tags</h2>
+    <h2 class="font-display text-4xl leading-tight mt-8 text-taupe-600">
+      Popular Tags
+    </h2>
 
     <div class="text-taupe-500 py-8 grid gap-2 sm:grid-cols-2 grid-cols-1">
       {tagsWithCount.slice(0, 9).map((tag) => (
-        <a href={`/tags/${tag.id}/`} class="uppercase text-lg font-mono tracking-widest max-w-2/3">
+        <a
+          href={`/tags/${tag.id}/`}
+          class="uppercase text-lg font-mono tracking-widest max-w-2/3"
+        >
           <div class="flex items-center justify-between">
             {tag.name}
             <span class="flex w-fit px-2">
@@ -89,9 +87,9 @@ const tagsWithCount = tags
     </div>
   </div>
 )}
+      </div>
     </div>
-  </div>
   </section>
 
-    <Footer />
+  <Footer />
 </BaseLayout>

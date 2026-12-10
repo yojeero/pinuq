@@ -1,6 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import type { GetStaticPathsOptions, Page } from "astro";
+import Footer from "@/components/landing/Footer.astro";
+import Navigation from "@/components/landing/Navigation.astro";
 import Pagination from "@/components/Pagination.astro";
 import PostListItem from "@/components/PostListItem.astro";
 import siteConfig from "@/data/site-config";
@@ -43,15 +45,31 @@ const currentTag = allTags.find((tag) => {
   : `${currentTag?.name}`}
   description={`Insights, guides, and tips on ${currentTag?.name} from a full stack developer.`}
 >
-  <section class="w-full max-w-5xl mx-auto py-[clamp(4rem,6vw,8rem)]">
-    <h1 class="font-mono text-4xl mb-8 sm:text-[2.5rem]">
-      {currentTag?.name}
-    </h1>
-    <ul class="flex flex-col gap-10">
-      {blog.map((post) => (
-  <PostListItem post={post} hideTags={true} class="flex flex-col gap-1" />
+  <Navigation />
+
+  <section class="relative z-0 w-full px-8 py-8 lg:py-24">
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] journal-light dark:journal-dark"
+    ></div>
+
+    <div class="w-full max-w-4xl mx-auto">
+      <h2 class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8">
+        Tag: {currentTag?.name} 
+      </h2>
+
+      <p class="text-black dark:text-taupe-500">
+        open any posts used such <span class="text-blue-500">tag</span>.
+      </p>
+
+      <ul class="py-12 flex flex-col gap-4">
+        {blog.map((post) => (
+  <PostListItem post={post} hideTags={true} class="flex" />
 ))}
-    </ul>
-    <Pagination page={page} />
+      </ul>
+      <Pagination page={page} />
+    </div>
   </section>
+
+  <Footer />
 </BaseLayout>

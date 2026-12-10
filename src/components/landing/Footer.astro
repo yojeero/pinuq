@@ -36,7 +36,7 @@ const currentYear = new Date().getFullYear();
           <Image
             src={logoImage}
             alt="logotype image"
-            class="w-28 aspect-square object-cover bg-green-500  overflow-hidden mx-auto squircle rounded-4xl p-4"
+            class="w-24 aspect-square object-cover bg-green-500  overflow-hidden mx-auto squircle rounded-full p-4"
             loading="lazy"
             decoding="async"
           />
@@ -60,9 +60,7 @@ const currentYear = new Date().getFullYear();
                   data-astro-reload
                   class="group inline-flex items-center gap-2"
                 >
-                  <Mail
-                    class="size-4 group-hover:text-rose-500 shrink-0"
-                  />
+                  <Mail class="size-4 group-hover:text-rose-500 shrink-0" />
                   <span>Email</span>
                 </a>
               </li>
@@ -120,49 +118,29 @@ const currentYear = new Date().getFullYear();
 
           <ul class="mt-5 space-y-3.5">
             <li>
-              <a
-                href="/"
-                class="group inline-flex items-center gap-2"
-              >
-                <House
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="/" class="group inline-flex items-center gap-2">
+                <House class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Home</span></a
               >
             </li>
 
             <li>
-              <a
-                href="#team"
-                class="group inline-flex items-center gap-2"
-              >
-                <User
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="#team" class="group inline-flex items-center gap-2">
+                <User class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>About</span></a
               >
             </li>
 
             <li>
-              <a
-                href="#journal"
-                class="group inline-flex items-center gap-2"
-              >
-                <Clock
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="#journal" class="group inline-flex items-center gap-2">
+                <Clock class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Now</span></a
               >
             </li>
 
             <li>
-              <a
-                href="/blog/all"
-                class="group inline-flex items-center gap-2"
-              >
-                <SquareText
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="/blog/all" class="group inline-flex items-center gap-2">
+                <SquareText class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Blog</span>
               </a>
             </li>
@@ -186,37 +164,22 @@ const currentYear = new Date().getFullYear();
 
           <ul class="mt-5 space-y-3.5">
             <li>
-              <a
-                href="/tags/"
-                class="group inline-flex items-center gap-2"
-              >
-                <Tag
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="/tags/" class="group inline-flex items-center gap-2">
+                <Tag class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Tags</span>
               </a>
             </li>
 
             <li>
-              <a
-                href="/glossary/"
-                class="group inline-flex items-center gap-2"
-              >
-                <BookOpen
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="/glossary/" class="group inline-flex items-center gap-2">
+                <BookOpen class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Glossary</span>
               </a>
             </li>
 
             <li>
-              <a
-                href="/rss.xml"
-                class="group inline-flex items-center gap-2"
-              >
-                <Rss
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="/rss.xml" class="group inline-flex items-center gap-2">
+                <Rss class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>RSS</span>
               </a>
             </li>
@@ -226,21 +189,14 @@ const currentYear = new Date().getFullYear();
                 href="/sitemap-index.xml"
                 class="group inline-flex items-center gap-2"
               >
-                <Network
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+                <Network class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Sitemap</span>
               </a>
             </li>
 
             <li>
-              <a
-                href="/llms.json"
-                class="group inline-flex items-center gap-2"
-              >
-                <Bot
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+              <a href="/llms.json" class="group inline-flex items-center gap-2">
+                <Bot class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>LLM json</span>
               </a>
             </li>
@@ -258,9 +214,7 @@ const currentYear = new Date().getFullYear();
                 rel="noopener noreferrer"
                 class="group inline-flex items-center gap-2"
               >
-                <Armchair
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+                <Armchair class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Yojee</span>
               </a>
             </li>
@@ -272,9 +226,7 @@ const currentYear = new Date().getFullYear();
                 rel="noopener noreferrer"
                 class="group inline-flex items-center gap-2"
               >
-                <Coffee
-                  class="size-4 group-hover:text-rose-500 shrink-0"
-                />
+                <Coffee class="size-4 group-hover:text-rose-500 shrink-0" />
                 <span>Pinuq</span>
               </a>
             </li>
@@ -328,9 +280,7 @@ const currentYear = new Date().getFullYear();
         >
       </p>
 
-      <p
-        class="py-4 flex flex-wrap items-center justify-center gap-1"
-      >
+      <p class="py-4 flex flex-wrap items-center justify-center gap-1">
         <span>Run with</span>
         <a
           href="https://astro.build/"

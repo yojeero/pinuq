@@ -36,20 +36,18 @@ for (const post of sortedPosts) {
   <Navigation />
 
   <section class="relative z-0 w-full px-8 py-8 lg:py-24">
-
     <div
       aria-hidden="true"
       class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] journal-light dark:journal-dark"
     ></div>
 
-      <div class="w-full mx-auto max-w-4xl">
-
-    <h2
-      class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8"
-    >
-      Writing
-    </h2>
-    {Array.from(groupedPosts.entries()).map(([year, monthsMap]) => (
+    <div class="w-full mx-auto max-w-4xl">
+      <h2
+        class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8"
+      >
+        Writing
+      </h2>
+      {Array.from(groupedPosts.entries()).map(([year, monthsMap]) => (
   <div class="flex flex-col gap-6">
     <h2 class="font-display text-blue-600 text-4xl mt-6">{year}</h2>
 
@@ -82,7 +80,7 @@ for (const post of sortedPosts) {
     ))}
   </div>
 ))}
-  </div>
+    </div>
   </section>
 
   <Footer />
