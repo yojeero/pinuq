@@ -16,7 +16,7 @@ import {
   User,
 } from "@lucide/astro";
 import { Icon } from "astro-icon/components";
-import logoImage from "@/assets/images/logo.png";
+import logoImage from "@/assets/images/logo-dark.png";
 
 const currentYear = new Date().getFullYear();
 ---
@@ -25,7 +25,7 @@ const currentYear = new Date().getFullYear();
   class="relative z-0 border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900 transition-colors text-sm tracking-widest text-foreground/70"
 >
   <div class="mx-auto max-w-6xl px-6 py-16 sm:py-24 lg:px-8 lg:py-28">
-    <div class="grid grid-cols-1 gap-14 xl:grid-cols-12 xl:gap-8">
+    <div class=" grid grid-cols-1 gap-14 xl:grid-cols-12 xl:gap-8">
       <div class="xl:col-span-4">
         <a
           href="/"
@@ -36,7 +36,8 @@ const currentYear = new Date().getFullYear();
           <Image
             src={logoImage}
             alt="logotype image"
-            class="w-24 aspect-square object-cover bg-green-500  overflow-hidden mx-auto squircle rounded-full p-4"
+            class="w-32 aspect-square object-cover overflow-hidden 
+            rounded-full bg-gray-100 dark:bg-green-600"
             loading="lazy"
             decoding="async"
           />
