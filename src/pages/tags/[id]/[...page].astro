@@ -54,8 +54,10 @@ const currentTag = allTags.find((tag) => {
     ></div>
 
     <div class="w-full max-w-4xl mx-auto">
-      <h2 class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8">
-        Tag: {currentTag?.name} 
+      <h2
+        class="font-display text-[clamp(40px,6vw,72px)] leading-auto md:leading-18 tracking-wide mb-8"
+      >
+        Tag: {currentTag?.name}
       </h2>
 
       <p class="text-black dark:text-taupe-500">
@@ -63,9 +65,7 @@ const currentTag = allTags.find((tag) => {
       </p>
 
       <ul class="py-12 flex flex-col gap-4">
-        {blog.map((post) => (
-  <PostListItem post={post} hideTags={true} class="flex" />
-))}
+        {blog.map((post) => <PostListItem post={post} hideTags={true} class="flex" />)}
       </ul>
       <Pagination page={page} />
     </div>

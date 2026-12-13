@@ -36,10 +36,7 @@ const { title, excerpt, publishDate, tags = [] } = post.data;
   <div>
     <a
       href={`/blog/${post.id}/`}
-      class:list={[
-  "uppercase text-lg font-mono tracking-widest",
-  lead ? "" : "",
-]}
+      class:list={["uppercase text-lg font-mono tracking-widest", lead ? "" : ""]}
     >
       {title}
     </a>
@@ -48,10 +45,7 @@ const { title, excerpt, publishDate, tags = [] } = post.data;
   <p class="w-fit text-xs tracking-widest mt-3">
     {tags.map((tag, index) => (
       <>
-        <a
-          href={`/tags/${slugify(tag)}/`}
-          class="py-1"
-        >
+        <a href={`/tags/${slugify(tag)}/`} class="py-1">
           {tag}
         </a>
         {index < tags.length - 1 && (
