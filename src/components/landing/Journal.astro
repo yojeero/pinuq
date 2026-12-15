@@ -27,7 +27,7 @@ const { posts } = Astro.props;
 
     <div class="grid grid-cols-1 md:grid-cols-3 md:gap-6 dark:text-mauve-300">
       {posts.map((post, i) => (
-  <a href={`/blog/${post.id}/`} class="block overflow-hidden">
+  <a href={`/blog/${post.id}/`} class="block overflow-hidden hover:text-rose-600">
     <article
       class:list={[
         "w-full text-xs tracking-widest rounded-2xl border border-gray-300 dark:border-gray-700/80 mt-4 p-8",
