@@ -7,11 +7,11 @@ import { resolveAvatar } from "@/utils/team-utils";
 
 <section
   id="team"
-  class="relative z-0 w-full bg-background/80 border-b border-gray-200/70 dark:border-gray-800 transition-colors"
+  class="relative z-0 w-full dark:bg-background/80"
 >
   <div
     aria-hidden="true"
-    class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] team-light dark:team-dark"
+    class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] dark:team-dark"
   ></div>
 
   <div class="grid w-full max-w-6xl mx-auto p-8 m-24">
@@ -25,7 +25,7 @@ import { resolveAvatar } from "@/utils/team-utils";
   const avatar = resolveAvatar(member.avatar);
   if (!avatar) return null;
   return (
-    <div class="grid w-full rounded-2xl shadow-lg ring-1 ring-gray-900/5 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm dark:ring-white/10">
+    <div class="grid w-full rounded-2xl md:shadow-team ring ring-white/60 bg-white/20 dark:bg-gray-900/80 backdrop-blur-sm dark:ring-white/5">
       <Image
         src={avatar}
         alt={member.name}
@@ -43,7 +43,7 @@ import { resolveAvatar } from "@/utils/team-utils";
 })}
 
       <div
-        class="w-full grid col-span-1 md:col-span-3 p-8 bg-olive-300/30 dark:bg-gray-800/30 rounded-2xl shadow-lg"
+        class="w-full grid col-span-1 md:col-span-3 p-8 ring ring-white/60 bg-white/20 dark:bg-gray-800/30 backdrop-blur-sm dark:ring-white/5 rounded-2xl md:shadow-card"
       >
         <h2 class="font-display text-5xl leading-tight py-8">About Us</h2>
 

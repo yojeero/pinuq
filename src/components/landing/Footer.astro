@@ -22,9 +22,9 @@ const currentYear = new Date().getFullYear();
 ---
 
 <footer
-  class="relative z-0 border-t border-gray-100 dark:border-gray-800 bg-background dark:bg-gray-900 transition-colors text-sm tracking-widest text-foreground/70"
+  class="relative z-0 border-t border-white/80 dark:border-gray-800 dark:bg-gray-900 transition-colors text-sm tracking-widest text-foreground/70 py-12"
 >
-  <div class="mx-auto max-w-6xl px-6 py-16 sm:py-24 lg:px-8 lg:py-28">
+  <div class="mx-auto max-w-6xl px-8 py-12">
     <div class=" grid grid-cols-1 gap-14 xl:grid-cols-12 xl:gap-8">
       <div class="xl:col-span-4">
         <a
@@ -265,9 +265,10 @@ const currentYear = new Date().getFullYear();
         </div>
       </nav>
     </div>
+    </div>
 
     <div
-      class="mt-16 border-t border-gray-100 dark:border-gray-800/80 pt-8 sm:mt-20 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs"
+      class="mx-auto max-w-6xl px-2 pt-12 border-t border-white/80 dark:border-gray-800/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs"
     >
       <p>
         <span>© {currentYear}</span>
@@ -303,5 +304,5 @@ const currentYear = new Date().getFullYear();
         </a>
       </p>
     </div>
-  </div>
+
 </footer>
