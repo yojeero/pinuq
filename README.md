@@ -1,6 +1,6 @@
 ![Pinuq Preview](./preview/d1.webp)
 
-# 📝 Blog `Pinuq`     
+# Blog `Pinuq`     
 
 ### Deploy in one click 👇
 

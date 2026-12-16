@@ -11,14 +11,22 @@ tags:
 import { Image } from 'astro:assets';
 import image1 from './1.webp';
 import image2 from './2.webp';   
-import image3 from './3.webp';
-import image4 from './4.webp';   
 
-<div class="grid grid-cols-1 md:grid-cols-2 gap-2 not-prose">
-  <Image src={image1} alt="mango-astro" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
-  <Image src={image2} alt="mango-astro" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
-  <Image src={image3} alt="mango-astro" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
-  <Image src={image4} alt="mango-astro" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
+<div class="w-full grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-4 not-prose">
+  <Image 
+    src={image1} 
+    alt="mango" 
+    quality={100}
+    densities={[1, 2]}
+    class="object-cover object-center overflow-hidden rounded-md" 
+  />
+  <Image 
+    src={image2} 
+    alt="mango" 
+    quality={100}
+    densities={[1, 2]}
+    class="object-cover object-center overflow-hidden rounded-md" 
+  />
 </div>
 
 #### Main

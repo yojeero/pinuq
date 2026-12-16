@@ -12,9 +12,21 @@ import { Image } from 'astro:assets';
 import image1 from './cream.webp';
 import image2 from './moka.webp'; 
 
-<div class="grid grid-cols-1 gap-2 not-prose">
-  <Image src={image1} alt="theme" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
-  <Image src={image2} alt="theme" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
+<div class="w-full grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-4 not-prose">
+  <Image 
+    src={image1} 
+    alt="vscode" 
+    quality={100}
+    densities={[1, 2]}
+    class="object-cover object-center overflow-hidden rounded-md" 
+  />
+  <Image 
+    src={image2} 
+    alt="vscode" 
+    quality={100}
+    densities={[1, 2]}
+    class="object-cover object-center overflow-hidden rounded-md" 
+  />
 </div>
 
 ### Cream - the light theme.   

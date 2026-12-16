@@ -1,6 +1,6 @@
 ---
 title: "Herbstluftwm Turbo"
-excerpt: "Hlwm dotfiles for the Arch Linux. Used Kanagawa theme and Gruvbox icons. Very stylish theme in the dark contrast."
+excerpt: "Hlwm dotfiles for the Arch Linux. Used Kanagawa theme and Gruvbox icons."
 publishDate: '2026-08-24'
 author: "Yojee"
 tags:
@@ -12,9 +12,21 @@ import { Image } from 'astro:assets';
 import image1 from './1.webp';
 import image2 from './2.webp';   
 
-<div class="grid grid-cols-1 md:grid-cols-2 gap-2 not-prose">
-  <Image src={image1} alt="hlwm-turbo" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
-  <Image src={image2} alt="hlwm-turbo" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
+<div class="w-full grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-4 not-prose">
+  <Image 
+    src={image1} 
+    alt="hlwm" 
+    quality={100}
+    densities={[1, 2]}
+    class="object-cover object-center overflow-hidden rounded-md" 
+  />
+  <Image 
+    src={image2} 
+    alt="hlwm" 
+    quality={100}
+    densities={[1, 2]}
+    class="object-cover object-center overflow-hidden rounded-md" 
+  />
 </div>
 
 #### Main

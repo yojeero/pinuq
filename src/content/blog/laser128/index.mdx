@@ -8,9 +8,15 @@ tags:
 ---
 
 import { Image } from 'astro:assets';
-import image1 from './laser128.webp';  
+import image1 from './1.webp';  
 
-<Image src={image1} alt="laser128" class="w-full aspect-[16/10] object-cover ring ring-inset ring-gray-800/40 rounded-lg overflow-hidden" />
+  <Image 
+    src={image1} 
+    alt="laser128" 
+    quality={100}
+    densities={[1, 2]}
+    class="w-ful object-cover object-center overflow-hidden rounded-md" 
+  />
 
 ### Laser 128 - my first computer. 
 
