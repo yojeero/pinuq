@@ -14,7 +14,6 @@ const { posts } = Astro.props;
   id="journal"
   class="relative z-0 w-full bg-white/20 dark:bg-background/80 border-y border-white dark:border-gray-800 transition-colors"
 >
-
   <div
     aria-hidden="true"
     class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[48rem] bg-no-repeat dark:journal-dark"
@@ -28,7 +27,10 @@ const { posts } = Astro.props;
 
     <div class="grid grid-cols-1 md:grid-cols-3 md:gap-6 dark:text-mauve-300">
       {posts.map((post, i) => (
-  <a href={`/blog/${post.id}/`} class="block overflow-hidden hover:text-rose-600">
+  <a
+    href={`/blog/${post.id}/`}
+    class="block overflow-hidden hover:text-rose-600"
+  >
     <article
       class:list={[
         "w-full text-xs tracking-widest rounded-2xl border border-gray-300 dark:border-gray-700/80 mt-4 p-8",
