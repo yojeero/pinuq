@@ -5,7 +5,7 @@ import ThemeToggle from "@/components/ThemeToggle.astro";
 const navItems = [
   { text: "Home", href: "/" },
   { text: "Blog", href: "/blog/all" },
-  { text: "Glossary", href: "/glossary/" },
+  { text: "Glossary", href: "/glossary" },
 ];
 ---
 
@@ -60,7 +60,7 @@ const navItems = [
         </a>
 
         <a
-          href="#journal"
+          href="/#journal"
           title="Projects"
           class="inline-flex items-center shrink-0 px-2 py-1 rounded-full transition-all whitespace-nowrap max-w-[220px] hover:bg-white/80 hover:text-rose-600 text-amber-900 dark:bg-gray-800 dark:text-green-500 dark:hover:bg-gray-900"
           aria-current="true"
@@ -68,7 +68,7 @@ const navItems = [
         >
 
         <a
-          href="/tags/"
+          href="/tags"
           title="Tags"
           class="inline-flex items-center shrink-0 px-2 py-1 rounded-full ttransition-all whitespace-nowrap max-w-[220px] truncate hover:bg-white/80 hover:text-rose-600 dark:hover:bg-gray-800"
           ><span class="truncate">Tags</span></a
