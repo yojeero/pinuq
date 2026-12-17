@@ -15,8 +15,7 @@
 - MDX Support
 - Built-in RSS Feed & Sitemap
 - Built-in LLM json
-- PWA - installing to the devices (Android & ..) like App
-- PWA icons
+- PWA - installing to the devices like App
 - Glossary - autogenerates from posts with category
 - SEO Ready (`robots.txt` & centralized `site-config.ts`)
 - Cloud & Vercel Hosting Ready
@@ -24,7 +23,7 @@
 - Clean UI & simple architecture
 - Lucide icons SVG integrated (@lucide/astro)
 - Light / Dark theme
-- Social SVG icons included
+- Social SVG & PWA icons included
 - MIT Licensed
 
 #### Tech Stack
