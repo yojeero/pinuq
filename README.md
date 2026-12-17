@@ -2,11 +2,9 @@
 
 # Blog `Pinuq`     
 
-### Deploy in one click 
+#### Look at the [Astro Themes Directory](https://portal.astro.build/themes/pinuq).
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yojeero/pinuq)
-
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/yojeero/pinuq)
+#### Deploy in one click on [Vercel](https://vercel.com/new/clone?repository-url=https://github.com/yojeero/pinuq) or [Cloudflare](https://deploy.workers.cloudflare.com/?url=https://github.com/yojeero/pinuq).
 
 ### Features 🧼
 
