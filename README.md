@@ -13,8 +13,7 @@
 - Blog in Tech & Lifestyle
 - 100% Lighthouse Performance
 - MDX Support
-- Built-in RSS Feed & Sitemap
-- Built-in LLM json
+- Built-in RSS Feed | Sitemap | LLM json
 - PWA - installing to the devices like App
 - Glossary - autogenerates from posts with category
 - SEO Ready (`robots.txt` & centralized `site-config.ts`)
