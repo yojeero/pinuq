@@ -2,7 +2,7 @@
 
 # Blog `Pinuq`     
 
-### Deploy in one click 👇
+### Deploy in one click 
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yojeero/pinuq)
 
@@ -20,7 +20,9 @@
 - Cloud & Vercel Hosting Ready
 - Responsive Design
 - Clean UI & simple architecture
+- Lucide icons SVG integrated (@lucide/astro)
 - Light / Dark theme
+- Social SVG icons included
 - MIT Licensed
 
 #### Tech Stack
