@@ -15,6 +15,8 @@
 - MDX Support
 - Built-in RSS Feed & Sitemap
 - Built-in LLM json
+- PWA - installing to the devices (Android & ..) like App
+- PWA icons
 - Glossary from posts with category
 - SEO Ready (`robots.txt` & centralized `site-config.ts`)
 - Cloud & Vercel Hosting Ready
