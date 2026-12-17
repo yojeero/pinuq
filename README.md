@@ -1,4 +1,4 @@
-![Pinuq Preview](./preview/d1.webp)
+![Pinuq Preview](./preview/d1.png)
 
 # Blog `Pinuq`     
 
@@ -17,7 +17,7 @@
 - Built-in LLM json
 - PWA - installing to the devices (Android & ..) like App
 - PWA icons
-- Glossary from posts with category
+- Glossary - autogenerates from posts with category
 - SEO Ready (`robots.txt` & centralized `site-config.ts`)
 - Cloud & Vercel Hosting Ready
 - Responsive Design
