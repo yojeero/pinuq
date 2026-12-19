@@ -1,0 +1,124 @@
+---
+title: "Lenovo z570"
+excerpt: "Partitioning and WM for old laptops."
+publishDate: '2026-12-16'
+author: "Yojee"
+tags:
+  - Linux
+  - Tech
+
+---
+
+import { Image } from 'astro:assets';
+import image1 from './1.webp';
+import image2 from './void.webp';
+import image3 from './solus.webp';
+import image4 from './arch.webp';
+
+  <Image 
+    src={image1} 
+    alt="laptop" 
+    quality={100}
+    densities={[1, 2]}
+    class="object-cover object-center overflow-hidden rounded-md" 
+  />
+
+# Lenovo z570 BIOS/Legacy MBR / i7 + 16Gb RAM
+
+For a combination of Intel HD 3000 (Sandy Bridge) + regular HDD.
+
+KDE Plasma actively loads the old built-in video chip with shaders and compositing effects, and also interrupts many background services (Baloo, Akonadi indexing), which immediately feels like slowdown on a slow HDD.
+But the environments and window managers you choose fit perfectly on this hardware:
+• XFCE (X11). The benchmark for responsiveness on old Intel graphics and HDD. Minimum background processes, instant response.
+• Tiling WM (bspwm, herbstluftwm on X11 / Sway, Mango WM on Wayland). Almost zero overhead for graphics and disk - with 16 GB of RAM and i7, everything will open instantly.
+	• Note for Wayland (Sway / MangoWC): The integrated Intel HD 3000 graphics only supports OpenGL 3.3 / Mesa i965 (crocus) and does not have Vulkan support. Sway and wlroots composers (including Mango WM) work fine on crocus, but if you suddenly encounter rendering artifacts or tearing in older applications, the X11 bundle (bspwm / herbstluftwm + picom) on this chip is still a little more predictable.
+
+Practical advice for such a build on Debian / LMDE
+
+1. Install the base Debian (Netinst) or XFCE build, and add bspwm / herbstluftwm / sway on top - this way you won’t get extra “heavy” software like Akonadi or extra daemons.
+2. Enable preload (sudo apt install preload) - with 16 GB of RAM, this daemon will pre-cache frequently launched programs into RAM, which will almost completely hide the slowness of the HDD when launching the browser and terminal.
+
+------------------------------------------
+
+# Partitioning 
+
+1. HDD on BIOS/Legacy > GPT   
+
+```
+/dev/sda1  unformatted Bios boot partition  8-300Mb 
+/dev/sda2  ext4  40Gb  /root 
+```   
+
+2. HDD on BIOS/Legacy > MBR
+
+```
+/dev/sda1  ext4  40Gb  /root 
+```
+
+> [!IMPORTANT]
+> Boot on the /dev/sda   
+
+---------------------------
+
+## Agarim Plasma / Void 
+
+<Image 
+  src={image2} 
+  alt="laptop" 
+  quality={100}
+  densities={[1, 2]}
+  class="object-cover object-center overflow-hidden rounded-md" 
+/>
+
+HDD > MBR   
+
+```
+/dev/sda1	512 MiB	ext4	/boot
+/dev/sda2	40–60 GiB	ext4	/  flag>boot
+```   
+
+> [!IMPORTANT]
+> Boot on the /dev/sda   
+
+-------------------
+
+## Solus XFCE
+
+<Image 
+  src={image3} 
+  alt="laptop" 
+  quality={100}
+  densities={[1, 2]}
+  class="object-cover object-center overflow-hidden rounded-md" 
+/>
+
+HDD > MBR   
+
+```
+/dev/sda1	512 MiB	ext4	/boot
+/dev/sda2	40–60 GiB	ext4	/  flag>boot
+```   
+
+> [!IMPORTANT]
+> Boot on the /dev/sda   
+
+-------------------   
+
+## Arch (v.2026.11.01) XFCE    
+
+<Image 
+  src={image4} 
+  alt="laptop" 
+  quality={100}
+  densities={[1, 2]}
+  class="object-cover object-center overflow-hidden rounded-md" 
+/>
+
+HDD > MBR   
+
+```
+/dev/sda1  ext4  40Gb /  root boot
+```
+
+> [!IMPORTANT]
+> Boot on the /dev/sda   
