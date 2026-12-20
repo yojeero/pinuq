@@ -13,6 +13,7 @@
 - MDX Support
 - Built-in RSS Feed | Sitemap | LLM json
 - PWA - installing to the devices like App
+- Share button on posts
 - Glossary - autogenerates from posts with category
 - SEO Ready (`robots.txt` & centralized `site-config.ts`)
 - Cloud & Vercel Hosting Ready
