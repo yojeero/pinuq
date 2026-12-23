@@ -57,4 +57,7 @@ otherwise, the incorrect address will remain.
 > [!NOTE]
 > `bun run astro preferences disable devToolbar` — run in your terminal in the root for disable Astro applet.   
 
+#### Glossary indexation
+The terms themselves are taken from the static file src/data/glossary (RAW_GLOSSARY_TERMS). Add the term there - it will appear on the page during the next build/dev server.
+
 
