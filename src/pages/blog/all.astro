@@ -38,59 +38,60 @@ const posts = sortedPosts.map((post) => {
         </h1>
 
         <p class="mt-4 text-base sm:text-lg max-w-3xl leading-relaxed">
-          All blog posts, sorted from newest to oldest, starting from the <span class="text-blue-500">top</span> of the page.
+          All blog posts, sorted from newest to oldest, starting from the
+          <span class="text-blue-500"> top </span> of the page.
         </p>
       </div>
 
       <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
         {posts.map(({ post, image }) => (
-          <a href={`/blog/${post.id}/`} class="block">
-            <article class="p-6 md:p-8 flex size-full flex-col items-start justify-between rounded-xl border border-gray-300/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs transition-colors hover:border-gray-400/80 hover:dark:border-green-800/80">
-              <div class="w-full">
-                <div class="relative w-full">
-                  {image && (
-                    <Image
-                      src={image}
-                      alt={post.data.title}
-                      loading="lazy"
-                      decoding="async"
-                      widths={[320, 480, 640, 800]}
-                      sizes="(min-width: 1280px) 360px, (min-width: 768px) 45vw, calc(100vw - 5rem)"
-                      class="aspect-[2/1] w-full rounded-xl border border-gray-300/60 dark:border-gray-800 object-cover"
-                    />
-                  )}
-                </div>
-                <div class="mt-5 flex items-center gap-x-3 text-xs">
-                  {post.data.tags?.[0] && (
-                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono tracking-wider border shrink-0 bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/20">
-                      {post.data.tags[0]}
-                    </span>
-                  )}
-                  <time
-                    datetime={post.data.publishDate.toISOString()}
-                    class="text-ink-faint"
-                  >
-                    {post.data.publishDate.toLocaleDateString("en-US", {
-                      month: "long",
-                      day: "numeric",
-                      year: "numeric",
-                    })}
-                  </time>
-                </div>
-                <div class="group relative">
-                  <h3 class="text-lg font-medium leading-snug tracking-[-0.01em] md:text-xl text-ink mt-2">
-                    {post.data.title}
-                  </h3>
-                  {post.data.excerpt && (
-                    <p class="mt-2 line-clamp-2 text-[15px] leading-relaxed text-ink-soft">
-                      {post.data.excerpt}
-                    </p>
-                  )}
-                </div>
-              </div>
-            </article>
-          </a>
-        ))}
+  <a href={`/blog/${post.id}/`} class="block">
+    <article class="p-6 md:p-8 flex size-full flex-col items-start justify-between rounded-xl border border-gray-300/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs transition-colors hover:border-gray-400/80 hover:dark:border-green-800/80">
+      <div class="w-full">
+        <div class="relative w-full">
+          {image && (
+            <Image
+              src={image}
+              alt={post.data.title}
+              loading="lazy"
+              decoding="async"
+              widths={[320, 480, 640, 800]}
+              sizes="(min-width: 1280px) 360px, (min-width: 768px) 45vw, calc(100vw - 5rem)"
+              class="aspect-[2/1] w-full rounded-xl border border-gray-300/60 dark:border-gray-800 object-cover"
+            />
+          )}
+        </div>
+        <div class="mt-5 flex items-center gap-x-3 text-xs">
+          {post.data.tags?.[0] && (
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono tracking-wider border shrink-0 bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/20">
+              {post.data.tags[0]}
+            </span>
+          )}
+          <time
+            datetime={post.data.publishDate.toISOString()}
+            class="text-ink-faint"
+          >
+            {post.data.publishDate.toLocaleDateString("en-US", {
+              month: "long",
+              day: "numeric",
+              year: "numeric",
+            })}
+          </time>
+        </div>
+        <div class="group relative">
+          <h3 class="text-lg font-medium leading-snug tracking-[-0.01em] md:text-xl text-ink mt-2">
+            {post.data.title}
+          </h3>
+          {post.data.excerpt && (
+            <p class="mt-2 line-clamp-2 text-[15px] leading-relaxed text-ink-soft">
+              {post.data.excerpt}
+            </p>
+          )}
+        </div>
+      </div>
+    </article>
+  </a>
+))}
       </div>
     </div>
   </section>
