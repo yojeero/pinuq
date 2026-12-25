@@ -38,9 +38,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
 >
   <Navigation />
 
-  <section
-    class="relative z-0 w-full bg-background/80 border-b border-gray-200/70 dark:border-gray-800 transition-colors"
-  >
+  <section class="relative z-0 w-full bg-background/80">
     <div
       aria-hidden="true"
       class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] journal-light dark:journal-dark"
@@ -79,7 +77,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           class="mt-8 grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-4 text-xs font-mono tracking-wider"
         >
           <div
-            class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
+            class="px-3.5 py-2 rounded-xl border border-gray-300/80 hover:border-gray-400/80 hover:dark:border-green-800 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 cursor-pointer"
           >
             <span class="size-2 rounded-full bg-emerald-500"></span>
             <span class="font-bold">{stats.totalTerms}</span>
@@ -87,7 +85,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           </div>
 
           <div
-            class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
+            class="px-3.5 py-2 rounded-xl border border-gray-300/80 hover:border-gray-400/80 hover:dark:border-green-800 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 cursor-pointer"
           >
             <span class="size-2 rounded-full bg-blue-500"></span>
             <span class="font-bold">{stats.totalArticlesIndexed}</span>
@@ -95,7 +93,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           </div>
 
           <div
-            class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
+            class="px-3.5 py-2 rounded-xl border border-gray-300/80 hover:border-gray-400/80 hover:dark:border-green-800 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 cursor-pointer"
           >
             <span class="size-2 rounded-full bg-amber-500"></span>
             <span class="font-bold">{stats.totalDomains}</span>
@@ -103,7 +101,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           </div>
 
           <div
-            class="px-3.5 py-2 rounded-xl border border-gray-200/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 shadow-2xs"
+            class="px-3.5 py-2 rounded-xl border border-gray-300/80 hover:border-gray-400/80 hover:dark:border-green-800 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs flex items-center gap-2 cursor-pointer"
           >
             <span class="size-2 rounded-full bg-rose-500"></span>
             <span class="font-bold">{stats.totalCrossReferences}</span>
@@ -113,7 +111,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
       </header>
 
       <div
-        class="max-w-6xl mx-auto p-2 md:p-8 bg-white/95 dark:bg-gray-800/80 backdrop-blur-md border-b border-gray-200/75 dark:border-gray-800 transition-colors rounded-2xl mb-8"
+        class="max-w-6xl mx-auto p-2 md:p-8 bg-white/95 dark:bg-gray-800/80 backdrop-blur-md border border-gray-300/80 dark:border-gray-800 transition-colors rounded-2xl mb-8"
       >
         <div class="relative w-full mb-3.5">
           <label for="glossary-search" class="sr-only"
@@ -129,7 +127,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             id="glossary-search"
             placeholder="Filter glossary terms (e.g. Wayland, Git)..."
             autocomplete="off"
-            class="w-full pl-10 pr-10 sm:pr-20 py-2.5 text-sm rounded-xl border border-gray-200/90 dark:border-gray-700 bg-white/90 dark:bg-gray-900/90 placeholder-taupe-600 dark:placeholder-taupe-600 focus:outline-hidden focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500 transition-all shadow-2xs"
+            class="w-full pl-10 pr-10 sm:pr-20 py-2.5 text-sm rounded-xl border border-gray-200/90 dark:border-gray-700 bg-white/90 dark:bg-gray-900/90 placeholder-taupe-600 dark:placeholder-taupe-600 focus:outline-hidden focus:border focus:border-rose-500 transition-all"
           >
           <div
             class="absolute inset-y-0 right-0 pr-3 flex items-center gap-1.5"
@@ -159,7 +157,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           <button
             type="button"
             data-category="all"
-            class="active inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider bg-amber-500 text-black hover:bg-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 transition-colors duration-300 shadow-2xs"
+            class="active inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider bg-amber-500 text-black border border-gray-200/50 hover:bg-amber-400 focus-visible:outline-2 focus-visible:border-offset-2 focus-visible:border-amber-500 transition-colors duration-300"
             role="tab"
             aria-selected="true"
           >
@@ -173,7 +171,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
   <button
     type="button"
     data-category={cat.name}
-    class="category-pill inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider transition-all cursor-pointer bg-white/80 dark:bg-gray-800/60 border border-gray-200/80 dark:border-gray-700/80 hover:border-gray-300 dark:hover:border-gray-600"
+    class="category-pill inline-flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-lg text-xs font-mono tracking-wider transition-all cursor-pointer bg-white/80 dark:bg-gray-800/60 border border-gray-300/80 dark:border-gray-700/80 hover:border-gray-400/80 hover:dark:border-green-800"
     role="tab"
     aria-selected="false"
   >
@@ -188,7 +186,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
           class="pt-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           <div
-            class="flex items-center gap-0.5 sm:gap-1 min-w-max p-1 bg-gray-100/70 dark:bg-gray-800/50 rounded-xl border border-gray-200/60 dark:border-gray-800"
+            class="flex items-center gap-0.5 sm:gap-1 min-w-max p-1 bg-gray-100/70 dark:bg-gray-800/50 rounded-xl border border-gray-300/60 dark:border-gray-800 hover:border-gray-400/80 hover:dark:border-green-800"
           >
             {letters.map(({ char, count }) => {
   const anchorId = `letter-${char === "#" ? "num" : char.toLowerCase()}`;
@@ -247,7 +245,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
       class="letter-section scroll-mt-56 sm:scroll-mt-52 md:scroll-mt-44"
       data-section-letter={group.letter}
     >
-      <div class="flex items-center justify-between pb-3 mb-6 border-b border-gray-200/80 dark:border-gray-800">
+      <div class="flex items-center justify-between pb-3 mb-6 border-b border-gray-300/80 dark:border-gray-800 hover:border-gray-400/80 hover:dark:border-green-800 cursor-pointer">
         <div class="flex items-baseline gap-2.5">
           <h2 class="font-display text-3xl sm:text-4xl font-bold">
             {group.letter}
@@ -270,7 +268,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         {group.terms.map((term) => (
           <article
             id={`term-${term.id}`}
-            class="glossary-card group relative flex flex-col justify-between p-4 sm:p-6 rounded-2xl border border-gray-200/80 dark:border-gray-800/80 bg-white/70 dark:bg-gray-800/40 backdrop-blur-xs hover:border-gray-300 dark:hover:border-gray-700 transition-all duration-200 shadow-2xs hover:shadow-sm scroll-mt-60 sm:scroll-mt-52 md:scroll-mt-48"
+            class="glossary-card group relative flex flex-col justify-between p-4 sm:p-6 rounded-2xl border border-gray-300/80 dark:border-gray-800/80 bg-white/70 dark:bg-gray-800/40 backdrop-blur-xs hover:border-gray-300  hover:border-gray-400/80 hover:dark:border-green-800 cursor-pointer transition-all duration-200  scroll-mt-60 sm:scroll-mt-52 md:scroll-mt-48"
             data-id={term.id}
             data-name={term.name.toLowerCase()}
             data-fullname={term.fullName.toLowerCase()}
