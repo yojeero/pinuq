@@ -26,13 +26,15 @@ const tagsWithCount = tags
 >
   <Navigation />
 
-  <section class="relative z-0 w-full px-8 py-8 lg:py-24">
+  <section class="relative z-0 w-full">
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] journal-light dark:journal-dark"
+      class="pointer-events-none absolute z-10 overflow-hidden inset-0 h-168 journal-light dark:journal-dark"
     ></div>
 
-    <div class="w-full max-w-6xl mx-auto">
+    <div
+      class="w-full mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 items-center my-12 md:my-24 justify-center gap-8"
+    >
       <div class="mb-10 sm:mb-14">
         <h2
           class="font-display text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight"
@@ -48,14 +50,14 @@ const tagsWithCount = tags
 
       <div class="grid gap-6">
         <div>
-          <h2 class="font-display text-4xl leading-tight text-taupe-600 mt-12">
+          <h2 class="text-4xl leading-tight text-taupe-600 mt-12">
             All Tags ({tagsWithCount.length})
           </h2>
           <div class="py-8 flex flex-wrap gap-4">
             {tagsWithCount.map((tag) => (
   <a
     href={`/tags/${tag.id}/`}
-    class="flex w-fit inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono tracking-wider border shrink-0 bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/20"
+    class="w-fit inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono tracking-wider border shrink-0 bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/20"
   >
     <span class="size-2 rounded-full bg-blue-500"></span>
     <span class="text-xs tracking-widest text-gray-900 dark:text-blue-500 px-2 hover:text-white">
@@ -68,7 +70,7 @@ const tagsWithCount = tags
 
         {tagsWithCount.length > 0 && (
   <div>
-    <h2 class="font-display text-4xl leading-tight mt-8 text-taupe-600">
+    <h2 class="text-4xl leading-tight mt-8 text-taupe-600">
       Popular Tags
     </h2>
 
@@ -76,7 +78,7 @@ const tagsWithCount = tags
       {tagsWithCount.slice(0, 9).map((tag) => (
         <a
           href={`/tags/${tag.id}/`}
-          class="uppercase text-lg font-mono tracking-widest max-w-2/3"
+          class="uppercase text-lg tracking-wide max-w-2/3"
         >
           <div class="flex items-center justify-between">
             {tag.name}

@@ -24,13 +24,15 @@ const posts = sortedPosts.map((post) => {
 <BaseLayout title="All posts | PINUQ" description="All posts.">
   <Navigation />
 
-  <section class="relative z-0 w-full px-8 py-8 lg:py-24">
+  <section class="relative z-0 w-full">
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute z-10 overflow-hidden inset-0 top-0 h-[42rem] journal-light dark:journal-dark"
+      class="pointer-events-none absolute z-10 overflow-hidden inset-0 h-168 journal-light dark:journal-dark"
     ></div>
 
-    <div class="w-full mx-auto max-w-6xl">
+    <div
+      class="w-full mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 items-center my-12 md:my-24 justify-center gap-8"
+    >
       <div class="mb-10 sm:mb-14">
         <h1
           class="font-display text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight"
