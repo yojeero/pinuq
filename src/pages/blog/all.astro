@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 import Footer from "@/components/landing/Footer.astro";
 import Navigation from "@/components/landing/Navigation.astro";
+import PostCoverPlaceholder from "@/components/PostCoverPlaceholder.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getPostImage } from "@/utils/postImages";
 
@@ -39,7 +40,8 @@ const posts = sortedPosts.map((post) => {
 
         <p class="mt-4 text-base sm:text-lg max-w-3xl leading-relaxed">
           All blog posts, sorted from newest to oldest, starting from the
-          <span class="text-blue-500"> top </span> of the page.
+          <span class="text-blue-500"> top </span>
+          of the page.
         </p>
       </div>
 
@@ -49,7 +51,7 @@ const posts = sortedPosts.map((post) => {
     <article class="p-6 md:p-8 flex size-full flex-col items-start justify-between rounded-xl border border-gray-300/80 dark:border-gray-800 bg-white/70 dark:bg-gray-800/50 backdrop-blur-xs transition-colors hover:border-gray-400/80 hover:dark:border-green-800/80">
       <div class="w-full">
         <div class="relative w-full">
-          {image && (
+          {image ? (
             <Image
               src={image}
               alt={post.data.title}
@@ -59,6 +61,8 @@ const posts = sortedPosts.map((post) => {
               sizes="(min-width: 1280px) 360px, (min-width: 768px) 45vw, calc(100vw - 5rem)"
               class="aspect-[2/1] w-full rounded-xl border border-gray-300/60 dark:border-gray-800 object-cover"
             />
+          ) : (
+            <PostCoverPlaceholder seed={post.id} tag={post.data.tags?.[0]} />
           )}
         </div>
         <div class="mt-5 flex items-center gap-x-3 text-xs">

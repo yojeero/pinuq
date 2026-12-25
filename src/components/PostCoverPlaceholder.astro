@@ -1,0 +1,106 @@
+---
+interface Props {
+  seed: string;
+  tag?: string;
+}
+
+const { seed, tag } = Astro.props;
+
+function hash(str: string) {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) {
+    h = (h << 5) - h + str.charCodeAt(i);
+    h |= 0;
+  }
+  return Math.abs(h);
+}
+
+const h = hash(seed);
+const variant = h % 3;
+const palettes = [
+  "bg-zinc-100 dark:bg-zinc-900 text-blue-500/80",
+  "bg-stone-100 dark:bg-zinc-900 text-emerald-600/80",
+  "bg-slate-100 dark:bg-zinc-900 text-amber-500/80",
+];
+const palette = palettes[h % palettes.length];
+---
+
+<div
+  aria-hidden="true"
+  class={`relative aspect-[2/1] w-full overflow-hidden rounded-xl border border-gray-300/60 dark:border-gray-800 ${palette}`}
+>
+  <svg
+    viewBox="0 0 800 400"
+    aria-hidden="true"
+    focusable="false"
+    class="size-full"
+    preserveAspectRatio="xMidYMid slice"
+  >
+    {variant === 0 && (
+  <>
+    <circle cx="620" cy="200" r="140" fill="currentColor" opacity="0.2" />
+    <rect
+      x="80"
+      y="90"
+      width="220"
+      height="220"
+      fill="currentColor"
+      opacity="0.9"
+    />
+    <line
+      x1="0"
+      y1="200"
+      x2="800"
+      y2="200"
+      stroke="currentColor"
+      stroke-width="2"
+      opacity="0.25"
+    />
+  </>
+)}
+    {variant === 1 && (
+  <>
+    <polygon points="0,400 320,400 160,80" fill="currentColor" opacity="0.85" />
+    <circle cx="580" cy="140" r="90" fill="currentColor" opacity="0.25" />
+    <rect
+      x="440"
+      y="250"
+      width="260"
+      height="60"
+      fill="currentColor"
+      opacity="0.4"
+    />
+  </>
+)}
+    {variant === 2 && (
+  <>
+    <rect
+      x="0"
+      y="0"
+      width="260"
+      height="400"
+      fill="currentColor"
+      opacity="0.15"
+    />
+    <circle cx="260" cy="200" r="110" fill="currentColor" opacity="0.85" />
+    <rect
+      x="520"
+      y="100"
+      width="180"
+      height="180"
+      rx="90"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="24"
+      opacity="0.35"
+    />
+  </>
+)}
+  </svg>
+
+  {tag && (
+  <span class="absolute bottom-3 left-3 font-mono text-[11px] uppercase tracking-wider text-gray-500 dark:text-gray-400">
+    {tag}
+  </span>
+)}
+</div>
