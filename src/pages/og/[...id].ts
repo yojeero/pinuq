@@ -14,7 +14,6 @@ const pages = Object.fromEntries(
 );
 
 const ogRoutesResult = await OGImageRoute({
-  param: "id",
   pages: pages,
   getSlug: (key) => `${key}.png`,
   getImageOptions: (_, page) => {

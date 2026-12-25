@@ -149,7 +149,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         </div>
 
         <div
-          class="flex items-center flex-wrap gap-1.5 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          class="flex items-center flex-wrap gap-1.5 overflow-x-auto pb-2 scrollbar-none"
           id="category-filters"
           role="tablist"
           aria-label="Category filters"
@@ -183,7 +183,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
 
         <nav
           aria-label="Alphabetical Index"
-          class="pt-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          class="pt-2 overflow-x-auto scrollbar-none"
         >
           <div
             class="flex items-center gap-0.5 sm:gap-1 min-w-max p-1 bg-gray-100/70 dark:bg-gray-800/50 rounded-xl border border-gray-300/60 dark:border-gray-800 hover:border-gray-400/80 hover:dark:border-green-800"
@@ -268,7 +268,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
         {group.terms.map((term) => (
           <article
             id={`term-${term.id}`}
-            class="glossary-card group relative flex flex-col justify-between p-4 sm:p-6 rounded-2xl border border-gray-300/80 dark:border-gray-800/80 bg-white/70 dark:bg-gray-800/40 backdrop-blur-xs hover:border-gray-300  hover:border-gray-400/80 hover:dark:border-green-800 cursor-pointer transition-all duration-200  scroll-mt-60 sm:scroll-mt-52 md:scroll-mt-48"
+            class="glossary-card group relative flex flex-col justify-between p-4 sm:p-6 rounded-2xl border border-gray-300/80 dark:border-gray-800/80 bg-white/70 dark:bg-gray-800/40 backdrop-blur-xs hover:border-gray-400/80 hover:dark:border-green-800 cursor-pointer transition-all duration-200  scroll-mt-60 sm:scroll-mt-52 md:scroll-mt-48"
             data-id={term.id}
             data-name={term.name.toLowerCase()}
             data-fullname={term.fullName.toLowerCase()}
@@ -280,7 +280,7 @@ function getCategoryBadgeStyle(category: GlossaryCategory): string {
             <div>
               <div class="flex flex-wrap items-start justify-between gap-x-3 gap-y-2 mb-2">
                 <div class="flex items-center gap-2 min-w-0">
-                  <h3 class="font-mono text-lg sm:text-2xl font-bold tracking-tight group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors break-words min-w-0">
+                  <h3 class="font-mono text-lg sm:text-2xl font-bold tracking-tight group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors wrap-break-words min-w-0">
                     <a href={`#term-${term.id}`} class="hover:underline">
                       {term.name}
                     </a>

@@ -10,6 +10,10 @@ import icon from "astro-icon";
 
 const blogDir = new URL("./src/content/blog/", import.meta.url);
 
+/**
+ * @param {string} url
+ * @returns {string | undefined}
+ */
 function getBlogLastmod(url) {
   const { pathname } = new URL(url);
   const match = pathname.match(/^\/blog\/([^/]+)\/?$/);
@@ -31,18 +35,13 @@ function getBlogLastmod(url) {
 
   const updated = content.match(/^updatedDate:\s*['"]?([\d-]{10})/m)?.[1];
   const published = content.match(/^publishDate:\s*['"]?([\d-]{10})/m)?.[1];
-  const date = updated ?? published;
 
-  return date ? new Date(date) : undefined;
+  return updated ?? published;
 }
 
 export default defineConfig({
   site: "https://pinuq.vercel.app",
   output: "static",
-
-  image: {
-    formats: ["webp"],
-  },
 
   markdown: {
     shikiConfig: {
@@ -103,7 +102,7 @@ export default defineConfig({
     sitemap({
       serialize(item) {
         const lastmod = getBlogLastmod(item.url);
-        return lastmod ? { ...item, lastmod } : item;
+        return lastmod ? { ...item, lastmod } : undefined;
       },
     }),
     icon({

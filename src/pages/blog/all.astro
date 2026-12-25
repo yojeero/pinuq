@@ -61,7 +61,7 @@ const posts = sortedPosts.map((post) => {
               decoding="async"
               widths={[320, 480, 640, 800]}
               sizes="(min-width: 1280px) 360px, (min-width: 768px) 45vw, calc(100vw - 5rem)"
-              class="aspect-[2/1] w-full rounded-xl border border-gray-300/60 dark:border-gray-800 object-cover"
+              class="aspect-2/1 w-full rounded-xl border border-gray-300/60 dark:border-gray-800 object-cover"
             />
           ) : (
             <PostCoverPlaceholder seed={post.id} tag={post.data.tags?.[0]} />

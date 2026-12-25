@@ -1,8 +1,9 @@
 import { getCollection } from "astro:content";
+import type { APIRoute } from "astro";
 import siteConfig from "@/data/site-config.ts";
 import { sortItemsByDateDesc } from "@/utils/data-utils.ts";
 
-export async function GET({ site }) {
+export const GET: APIRoute = async ({ site }) => {
   const posts = (await getCollection("blog")).sort(sortItemsByDateDesc);
   const siteUrl = String(site).replace(/\/$/, "");
 
@@ -32,4 +33,4 @@ export async function GET({ site }) {
   return new Response(JSON.stringify(data, null, 2), {
     headers: { "Content-Type": "application/json; charset=utf-8" },
   });
-}
+};
