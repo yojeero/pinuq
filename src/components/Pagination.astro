@@ -16,7 +16,7 @@ type Props = ListModeProps | PostModeProps;
 
 const props = Astro.props;
 const isListMode = "page" in props;
-const listPage = props.page as unknown as Page<unknown> | null;
+const listPage: Page<unknown> | null = isListMode ? props.page : null;
 const firstPageUrl = isListMode ? props.firstPageUrl : undefined;
 
 const hasPrev = isListMode
